@@ -9,7 +9,8 @@ import { parseSheetFile, sheetExport } from "../../features/sheets/sheetFiles.js
 test("imitação exclui Blood Sorcery, a própria Alquimia e poderes fora dos níveis 1–4", async () => {
   const catalog = JSON.parse(await readFile(new URL("../../../server/data/vampire-disciplines.json", import.meta.url), "utf8"));
   const eligible = catalog.disciplines.filter(discipline => discipline.powers.some(power => canMimicPower(discipline, power)));
-  assert.equal(eligible.length, 9);
+  assert.equal(eligible.length, 10);
+  assert.ok(eligible.some(discipline => discipline.id === "oblivion"));
   assert.ok(!eligible.some(discipline => ["blood-sorcery", "thin-blood-alchemy"].includes(discipline.id)));
   for (const discipline of catalog.disciplines) {
     assert.ok(!canMimicPower(discipline, { level: 5 }));

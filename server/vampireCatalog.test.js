@@ -10,21 +10,42 @@ const fixture = () => ({ sourceUrl: "https://example.org/catalogo", disciplines:
 
 test("o catálogo versionado pode ser importado no PostgreSQL", async () => {
   const catalog = validateVampireCatalog(await loadVampireCatalog());
-  assert.equal(catalog.disciplines.length, 11);
-  assert.equal(catalog.disciplines.flatMap(item => item.powers).length, 95);
-  assert.ok(catalog.disciplines.find(item => item.name === "Animalism").powers.some(item => item.name === "Bond Famulus" && item.level === 1));
+  assert.equal(catalog.disciplines.length, 12);
+  const powers = catalog.disciplines.flatMap(item => item.powers);
+  assert.equal(powers.length, 198);
+  assert.equal(powers.reduce((sum, power) => sum + (power.details.editions?.length || 0), 0), 11);
+  assert.ok(catalog.disciplines.find(item => item.name === "Animalism").powers.some(item => item.name === "Animal Dominion" && item.level === 5));
   assert.ok(catalog.disciplines.find(item => item.name === "Thin-Blood Alchemy").powers.some(item => item.name === "Awaken the Sleeper" && item.level === 5));
+  const oblivion = catalog.disciplines.find(item => item.id === "oblivion");
+  const fatal = oblivion.powers.find(power => power.id === "oblivion--fatal-precognition");
+  assert.equal(fatal.name, "Fatal Prediction");
+  assert.deepEqual(fatal.details.aliases, ["Fatal Precognition"]);
+  assert.equal(fatal.details.sourceBook, "Vampire: The Masquerade Players Guide");
+  assert.equal(fatal.details.editions[0].name, "Fatal Precognition");
+  const shroud = oblivion.powers.find(power => power.id === "oblivion--where-the-shroud-thins");
+  assert.equal(shroud.name, "Where the Veil Thins");
+  assert.equal(shroud.details.editions[0].name, "Where the Shroud Thins");
+  assert.ok(oblivion.powers.find(power => power.name === "Ashes to Ashes").details.editions.length);
+  assert.ok(powers.every(power => ["power", "formula", "ritual", "ceremony"].includes(power.details.kind)));
+  assert.equal(powers.filter(power => power.details.kind === "ritual").length, 19);
+  assert.equal(powers.filter(power => power.details.kind === "ceremony").length, 10);
+  assert.equal(powers.filter(power => power.details.kind === "formula").length, 20);
+  const ceremonies = powers.filter(power => power.details.kind === "ceremony");
+  assert.equal(ceremonies.length, 10);
+  assert.ok(ceremonies.every(power => power.details.prerequisite && !/\bIngredients\s*:/i.test(power.details.prerequisite)));
+  assert.ok(powers.find(power => power.name === "Coax the Garden").details.sourcePage);
+  assert.equal(powers.find(power => power.name === "Ex Nihilo").details.prerequisite, "Withering Spirit");
+  assert.ok(powers.every(power => typeof power.details.sourcePage === "string" && power.details.sourcePage.trim()));
 });
 
-test("os 95 poderes contêm descrição e sistema; requisitos e regras adicionais permanecem separados", async () => {
-  const powers = (await loadVampireCatalog()).disciplines.flatMap(item => item.powers);
-  assert.ok(powers.every(power => power.description.trim() && power.details.system.trim()));
-  assert.equal(powers.filter(power => power.details.dicePool).length, 44);
-  assert.equal(powers.filter(power => power.details.ingredients).length, 7);
-  assert.equal(powers.find(power => power.name === "Unliving Hive").details.amalgam, "Obfuscate 2");
-  assert.equal(powers.find(power => power.name === "Vanish").details.prerequisite, "Cloak of Shadows");
-  assert.equal(powers.find(power => power.name === "Metamorphosis").details.prerequisite, "Shapechange");
-  assert.ok(powers.find(power => power.name === "Defractionate").details.calcinatio);
+test("a seed preserva cada chave do catálogo local anterior e mantém Shatter obsoleto legado", async () => {
+  const { execFileSync } = await import("node:child_process");
+  const old = JSON.parse(execFileSync("git", ["show", "HEAD:server/data/vampire-disciplines.json"], { encoding: "utf8" }));
+  const catalog = await loadVampireCatalog();
+  const nextIds = new Set(catalog.disciplines.flatMap(item => item.powers.map(power => power.id)));
+  for (const power of old.disciplines.flatMap(item => item.powers)) assert.ok(nextIds.has(power.id), `ID anterior ausente: ${power.id}`);
+  assert.ok(nextIds.has("fortitude--shatter"));
+  assert.ok(!nextIds.has("potence--shatter"));
 });
 
 test("catálogo rejeita poderes sem nível, níveis fora do intervalo e duplicatas antes de gravar", async () => {
@@ -50,4 +71,18 @@ test("importação preserva nível, fonte e detalhes usando parâmetros SQL", as
     id: "poder-teste", name: "Poder de teste", level: 1, description: "", discipline_id: "disciplina-teste",
     details: { Custo: "Um ponto" },
   }]);
+});
+
+test("a migração compatível marca Shatter de Potence como legado sem apagar a linha", async () => {
+  const catalog = fixture();
+  catalog.disciplines.push({ id: "fortitude", name: "Fortitude", powers: [
+    { id: "fortitude--shatter", name: "Shatter", level: 1, details: { kind: "power" } },
+  ] });
+  const queries = [];
+  await seedVampireCatalog({ query: async (sql, values) => queries.push({ sql, values }) }, catalog);
+  assert.equal(queries.length, 3);
+  assert.match(queries[2].sql, /SET details = old\.details \|\| '\{"legacy":true\}'::jsonb/);
+  assert.match(queries[2].sql, /old\.id = 'potence--shatter'/);
+  assert.match(queries[2].sql, /id = 'fortitude--shatter'/);
+  assert.deepEqual(JSON.parse(queries[2].values[0]).map(power => power.id), ["poder-teste", "fortitude--shatter"]);
 });

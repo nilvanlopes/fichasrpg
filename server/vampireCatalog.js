@@ -21,7 +21,13 @@ export function validateVampireCatalog(catalog) {
       if (!validText(power.id) || !validText(power.name) || !Number.isInteger(power.level)
         || power.level < 1 || power.level > 5 || powerIds.has(power.id) || powerNames.has(power.name)
         || (power.description !== undefined && typeof power.description !== "string")
-        || (power.details !== undefined && (!power.details || typeof power.details !== "object" || Array.isArray(power.details)))) {
+        || (power.details !== undefined && (!power.details || typeof power.details !== "object" || Array.isArray(power.details)))
+        || (power.details?.kind !== undefined && !["power", "formula", "ritual", "ceremony"].includes(power.details.kind))
+        || (power.details?.editions !== undefined && (!Array.isArray(power.details.editions)
+          || power.details.editions.some(edition => !edition || typeof edition !== "object"
+            || typeof edition.name !== "string" || !Number.isInteger(edition.level)
+            || typeof edition.description !== "string" || !edition.details || typeof edition.details !== "object"
+            || Array.isArray(edition.details) || "editions" in edition.details || "aliases" in edition.details)))) {
         throw new Error("Poder de disciplina inválido ou duplicado");
       }
       powerIds.add(power.id);
@@ -47,6 +53,16 @@ export async function seedVampireCatalog(client, catalog) {
     FROM jsonb_to_recordset($1::jsonb) AS p(id text, discipline_id text, name text, level integer, description text, details jsonb)
     ON CONFLICT (id) DO UPDATE SET discipline_id = EXCLUDED.discipline_id, name = EXCLUDED.name,
       level = EXCLUDED.level, description = EXCLUDED.description, details = EXCLUDED.details`, [JSON.stringify(powers)]);
+  const hasGuideShatter = powers.some(power => power.id === "fortitude--shatter")
+    && !powers.some(power => power.id === "potence--shatter");
+  if (hasGuideShatter) {
+    await client.query(`UPDATE vampire_discipline_powers AS old
+      SET details = old.details || '{"legacy":true}'::jsonb
+      WHERE old.id = 'potence--shatter'
+        AND EXISTS (SELECT 1 FROM vampire_discipline_powers WHERE id = 'fortitude--shatter')
+        AND NOT EXISTS (SELECT 1 FROM jsonb_to_recordset($1::jsonb) AS p(id text) WHERE p.id = 'potence--shatter')`,
+    [JSON.stringify(powers)]);
+  }
 }
 
 export async function loadVampireCatalog() {

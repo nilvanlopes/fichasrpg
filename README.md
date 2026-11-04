@@ -136,7 +136,7 @@ permite ajustá-lo. Método e origem acompanham o salvamento e o JSON exportado,
 nos campos `<poder>-distillation`, `<poder>-mimic-discipline` e
 `<poder>-mimic-power`. Remover ou substituir um poder limpa os metadados anteriores.
 
-O catálogo contém as 11 disciplinas e os 95 poderes da
+O catálogo contém as 12 disciplinas e os 111 poderes da
 [planilha de referência](https://docs.google.com/spreadsheets/d/1ln-mxkyH1L_ekIYoQHNW1LXe2N-K_l2ELBTTHL3Fh90/edit?gid=766982432),
 com os nomes em inglês e os níveis informados na origem. O arquivo
 `server/data/vampire-disciplines.json` é importado para as tabelas

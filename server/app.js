@@ -202,10 +202,22 @@ export function createApp({ pool, authUrl, publicOrigin, fetchAuth = fetch }) {
     const { rows } = await pool.query(`SELECT d.id, d.name, d.source_url,
       COALESCE(jsonb_agg(jsonb_build_object('id', p.id, 'name', p.name, 'level', p.level,
         'description', p.description, 'details', p.details) ORDER BY p.level, p.name)
-        FILTER (WHERE p.id IS NOT NULL), '[]'::jsonb) AS powers
+        FILTER (WHERE p.id IS NOT NULL AND p.details->>'legacy' = 'true'), '[]'::jsonb) AS legacy_powers,
+      COALESCE(jsonb_agg(jsonb_build_object('id', p.id, 'name', p.name, 'level', p.level,
+        'description', p.description, 'details', p.details) ORDER BY p.level, p.name)
+        FILTER (WHERE p.id IS NOT NULL AND COALESCE(p.details->>'legacy', 'false') <> 'true'
+          AND COALESCE(p.details->>'kind', 'power') IN ('power', 'formula')), '[]'::jsonb) AS powers,
+      COALESCE(jsonb_agg(jsonb_build_object('id', p.id, 'name', p.name, 'level', p.level,
+        'description', p.description, 'details', p.details) ORDER BY p.level, p.name)
+        FILTER (WHERE p.id IS NOT NULL AND COALESCE(p.details->>'kind', 'power') = 'ritual'
+          AND COALESCE(p.details->>'legacy', 'false') <> 'true'), '[]'::jsonb) AS rituals,
+      COALESCE(jsonb_agg(jsonb_build_object('id', p.id, 'name', p.name, 'level', p.level,
+        'description', p.description, 'details', p.details) ORDER BY p.level, p.name)
+        FILTER (WHERE p.id IS NOT NULL AND COALESCE(p.details->>'kind', 'power') = 'ceremony'
+          AND COALESCE(p.details->>'legacy', 'false') <> 'true'), '[]'::jsonb) AS ceremonies
       FROM vampire_disciplines d LEFT JOIN vampire_discipline_powers p ON p.discipline_id = d.id
       GROUP BY d.id ORDER BY d.name`);
-    res.json({ disciplines: rows });
+    res.json({ disciplines: rows.map(({ legacy_powers, ...discipline }) => ({ ...discipline, legacyPowers: legacy_powers })) });
   });
 
   app.get("/api/sheets", async (req, res) => {

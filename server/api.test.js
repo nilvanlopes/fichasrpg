@@ -269,6 +269,9 @@ test("Vampiro: catálogo no banco é idempotente, exige sessão e entrega apenas
     { id: "test-disciplina-a", name: "Disciplina A de teste", powers: [
       { id: "test-poder-cinco", name: "Poder avançado de teste", level: 5 },
       { id: "test-poder-um", name: "Poder inicial de teste", level: 1, description: "Descrição de teste", details: { Custo: "Um ponto" } },
+      { id: "test-formula", name: "Fórmula", level: 3, details: { kind: "formula" } },
+      { id: "test-ritual", name: "Ritual", level: 2, details: { kind: "ritual" } },
+      { id: "test-ceremony", name: "Cerimônia", level: 2, details: { kind: "ceremony", prerequisite: "Ritual" } },
     ] },
     { id: "test-disciplina-b", name: "Disciplina B de teste", powers: [
       { id: "test-outro-poder", name: "Outro poder de teste", level: 2 },
@@ -290,9 +293,13 @@ test("Vampiro: catálogo no banco é idempotente, exige sessão e entrega apenas
   const { disciplines } = await response.json();
   const first = disciplines.find(item => item.id === "test-disciplina-a");
   assert.equal(first.source_url, catalog.sourceUrl);
-  assert.deepEqual(first.powers.map(item => item.level), [1, 5]);
+  assert.deepEqual(first.powers.map(item => item.level), [1, 3, 5]);
   assert.equal(first.powers[0].description, "Descrição de teste");
   assert.deepEqual(first.powers[0].details, { Custo: "Um ponto" });
+  assert.deepEqual(first.rituals.map(item => item.id), ["test-ritual"]);
+  assert.deepEqual(first.ceremonies.map(item => item.id), ["test-ceremony"]);
+  assert.deepEqual(first.ceremonies[0].details, { kind: "ceremony", prerequisite: "Ritual" });
+  assert.deepEqual(first.legacyPowers, []);
   const second = disciplines.find(item => item.id === "test-disciplina-b");
   assert.deepEqual(second.powers.map(item => item.id), ["test-outro-poder"]);
   assert.deepEqual((await (await get("B", path)).json()).disciplines, disciplines);
