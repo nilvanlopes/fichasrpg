@@ -1,0 +1,5307 @@
+{
+  "sourceUrl": "https://docs.google.com/spreadsheets/d/1ln-mxkyH1L_ekIYoQHNW1LXe2N-K_l2ELBTTHL3Fh90/edit",
+  "entries": [
+    {
+      "id": "advantage-3-life-boon",
+      "type": "advantage",
+      "category": "Antecedente: Favores",
+      "name": "Life Boon",
+      "points": [
+        4,
+        5,
+        6
+      ],
+      "requirements": "Requer autorização expressa do Narrador na criação.",
+      "summary": "Um favor de vida custa 3 pontos a mais que o favor menor da mesma pessoa. Fora da criação, ganha-se em jogo.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "116"
+    },
+    {
+      "id": "advantage-3-major-boon",
+      "type": "advantage",
+      "category": "Antecedente: Favores",
+      "name": "Major Boon",
+      "points": [
+        2,
+        3,
+        4
+      ],
+      "requirements": "Na criação, atribua o favor a um vampiro específico.",
+      "summary": "Favor maior de um vampiro. Custa 1 ponto a mais que o favor menor da mesma pessoa. Fora da criação, ganha-se em jogo.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "115–116"
+    },
+    {
+      "id": "advantage-3-minor-boon",
+      "type": "advantage",
+      "category": "Antecedente: Favores",
+      "name": "Minor Boon",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "Na criação, atribua o favor a um vampiro específico.",
+      "summary": "Favor menor de um vampiro. Custa 1 para neófito ou ancilla, 2 para ancião, primogênito ou conselheiro, e 3 para Príncipe ou Barão. Fora da criação, ganha-se em jogo.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "115–116"
+    },
+    {
+      "id": "advantage-1-allies",
+      "type": "advantage",
+      "category": "Antecedentes: Aliados",
+      "name": "Allies",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "requirements": "Definir indivíduo/grupo e combinar eficácia e confiabilidade; máximo 6 por Aliado.",
+      "summary": "Apoio de um mortal ou grupo mortal. Combine Eficácia (1–4) e Confiabilidade (1–3), até 6 pontos por Aliado. O nível de Confiabilidade define se e quando atendem ao chamado.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "184–185",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "232"
+        }
+      ]
+    },
+    {
+      "id": "advantage-1-contacts",
+      "type": "advantage",
+      "category": "Antecedentes: Contatos",
+      "name": "Contacts",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "Definir quando necessário; pessoas bem posicionadas para fornecer informação.",
+      "summary": "Uma rede de contatos fornece informações e, conforme os pontos, acesso a bens ou serviços baratos, úteis ou caros/difíceis.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "185–186"
+    },
+    {
+      "id": "advantage-1-fame",
+      "type": "advantage",
+      "category": "Antecedentes: Fama",
+      "name": "Fame",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Pode ser fama entre mortais ou, pelo mesmo custo, entre Membros.",
+      "summary": "Cada ponto reduz a dificuldade de testes sociais contra admiradores e de muitos testes de caça; também aumenta a exposição pública.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "186–187"
+    },
+    {
+      "id": "advantage-1-influence",
+      "type": "advantage",
+      "category": "Antecedentes: Influência",
+      "name": "Influence",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Definir grupo ou região em que se aplica.",
+      "summary": "Poder na comunidade mortal permite obter audiência, favores e obediência em escala crescente; fora do grupo ou cidade o alcance cai.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "187–188"
+    },
+    {
+      "id": "advantage-1-mask",
+      "type": "advantage",
+      "category": "Antecedentes: Máscara",
+      "name": "Mask",
+      "points": [
+        1,
+        2
+      ],
+      "requirements": "Identidade falsa; a partir de dois pontos pode comprar vantagens adicionais de um ponto.",
+      "summary": "Uma identidade falsa resiste a verificações básicas; dois pontos resistem a investigação policial nacional.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "190"
+    },
+    {
+      "id": "advantage-1-mawla",
+      "type": "advantage",
+      "category": "Antecedentes: Mawla",
+      "name": "Mawla",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Um grupo de Mawali custa um ponto adicional em relação a indivíduo de mesmo nível.",
+      "summary": "Um Membro ou grupo oferece orientação, informação ou ajuda ocasional, esperando reciprocidade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "192"
+    },
+    {
+      "id": "advantage-1-herd",
+      "type": "advantage",
+      "category": "Antecedentes: Rebanho",
+      "name": "Herd",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Definir os recipientes; não pode combinar com Predador Óbvio.",
+      "summary": "Cultiva pessoas das quais pode alimentar-se com segurança: cada ponto sustenta uma Fome semanal e permite gerir Ressonâncias em escala crescente.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189–190"
+    },
+    {
+      "id": "advantage-1-resources",
+      "type": "advantage",
+      "category": "Antecedentes: Recursos",
+      "name": "Resources",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Definir origem e forma dos recursos; podem desaparecer durante a crônica.",
+      "summary": "Representa renda e patrimônio: de viver de salário em salário a possuir riqueza quase ilimitada.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "193"
+    },
+    {
+      "id": "advantage-1-haven",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Haven",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "—",
+      "summary": "Aumenta a segurança, privacidade e tamanho do local; cada ponto melhora resistência a descoberta e percepção de perigo no refúgio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "188"
+    },
+    {
+      "id": "advantage-1-retainers",
+      "type": "advantage",
+      "category": "Antecedentes: Retentores",
+      "name": "Retainers",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "Definir servos e forma de controlá-los.",
+      "summary": "Servos leais ajudam o personagem; níveis superiores representam maior competência e autonomia.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "194"
+    },
+    {
+      "id": "advantage-3-city-secrets",
+      "type": "advantage",
+      "category": "Antecedentes: Segredos da Cidade",
+      "name": "City Secrets",
+      "points": [
+        1
+      ],
+      "requirements": "Definir com o Narrador um segredo comprometedor sobre a estrutura de poder dos Membros locais; pode ser tomado até três vezes com segredos distintos.",
+      "summary": "Adquiriu informação comprometedora que oferece proteção e influência sobre quem deseja mantê-la oculta.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "118"
+    },
+    {
+      "id": "advantage-1-status",
+      "type": "advantage",
+      "category": "Antecedentes: Status",
+      "name": "Status",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Definir seita/comunidade; não se transfere entre seitas.",
+      "summary": "Reputação e posição entre os Membros, de neonato conhecido a figura central da liderança local.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "194"
+    },
+    {
+      "id": "advantage-3-death-proof",
+      "type": "advantage",
+      "category": "Caitiff",
+      "name": "Death-Proof",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "O personagem é imune a Oblivion e não pode aprender a Disciplina.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "234"
+    },
+    {
+      "id": "advantage-3-favored-blood",
+      "type": "advantage",
+      "category": "Caitiff",
+      "name": "Favored Blood",
+      "points": [
+        4
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Pode comprar pontos em qualquer Disciplina sem ter provado o sangue de outro vampiro que a possua.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "126"
+    },
+    {
+      "id": "advantage-3-mark-of-caine",
+      "type": "advantage",
+      "category": "Caitiff",
+      "name": "Mark of Caine",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Recebe dois dados para intimidar seguidores do mito de Caim; diableristas não adicionam Potência de Sangue e falhas tornam-se bestiais.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "126"
+    },
+    {
+      "id": "advantage-3-mockingbird",
+      "type": "advantage",
+      "category": "Caitiff",
+      "name": "Mockingbird",
+      "points": [
+        3
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Após beber sangue de vampiro, por uma noite pode usar um de seus poderes de Disciplina, respeitando seu maior nível; também imita sua Maldição de Clã.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "126"
+    },
+    {
+      "id": "advantage-3-sun-scarred",
+      "type": "advantage",
+      "category": "Caitiff",
+      "name": "Sun-Scarred",
+      "points": [
+        5
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Na primeira exposição solar da cena não sofre dano à Vitalidade, recebe dano agravado à Força de Vontade e resiste automaticamente a frenesi de terror; depois converte dano solar agravado em superficial.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "126"
+    },
+    {
+      "id": "advantage-3-uncle-fangs",
+      "type": "advantage",
+      "category": "Caitiff",
+      "name": "Uncle Fangs",
+      "points": [
+        3
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Tem acesso fácil a uma coterie local de três a cinco Sangues-Ralos, tratada como grupo de Aliados; incompatível com Liquidator.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "advantage-3-blood-empathy",
+      "type": "advantage",
+      "category": "Ghoul",
+      "name": "Blood Empathy",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de ghoul.",
+      "summary": "Sente à distância de até uma milha o estado emocional e psicológico do domitor cujo sangue bebeu mais recentemente; não é comunicação telepática.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "141"
+    },
+    {
+      "id": "advantage-3-unseemly-aura",
+      "type": "advantage",
+      "category": "Ghoul",
+      "name": "Unseemly Aura",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de ghoul.",
+      "summary": "A aura se parece com a de um Membro, podendo levar outros a superestimar você.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "141"
+    },
+    {
+      "id": "loresheet-bankers-of-dunsirn",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Bankers of Dunsirn",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "220",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-cainite-heresy",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Cainite Heresy",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "384",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-calling-the-family-reunion",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Calling the Family Reunion",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "228",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-carmelita-neillson",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Carmelita Neillson",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "184",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-carna",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Carna",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "385",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-child-of-the-angel-michael",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Child of the Angel Michael",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "229",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-children-of-tenochtitlan",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Children of Tenochtitlan",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "221",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-convention-of-thorns",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Convention of Thorns",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "387",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-descendant-of-hardestadt",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Descendant of Hardestadt",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "390",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-descendant-of-helena",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Descendant of Helena",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "391",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-descendants-of-the-baron",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Descendants of the Baron",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "222",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-fatima-al-faqadi",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Fatima al-Faqadi",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "185",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-fiorenza-savona",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Fiorenza Savona",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "186",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-flesh-eaters",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Flesh-Eaters",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "223",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-golconda",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Golconda",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "389",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-harbingers-of-ashur",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Harbingers of Ashur",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "224",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-jeanette-therese-voerman",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Jeanette / Therese Voerman",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "394",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-la-famiglia-giovanni",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "La Famiglia Giovanni",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "225",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-nasyon-san-an",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Nasyon San An",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "229",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-pure-ventrue-lineage",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Pure Ventrue Lineage",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "187",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-rudi",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Rudi",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "396",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-sect-war-veteran",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Sect War Veteran",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "392",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-servitor-of-irad",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Servitor of Irad",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "230",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-bahari",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Bahari",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "382",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-circulatory-system",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Circulatory System",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "386",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-criminal-puttanesca",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Criminal Puttanesca",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "226",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-cult-of-mithras",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Cult of Mithras",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "188",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-first-inquisition",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The First Inquisition",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "388",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-gorgons",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Gorgons",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "227",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-pyramid",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Pyramid",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "189",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-trinity",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Trinity",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "393",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-the-week-of-nightmares",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Week of Nightmares",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "395",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-theo-bell",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Theo Bell",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "383",
+      "groupOnly": true
+    },
+    {
+      "id": "loresheet-victoria-ash",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Victoria Ash",
+      "points": [
+        0
+      ],
+      "requirements": "",
+      "summary": "Os benefícios desta Loresheet têm custos próprios.",
+      "sourceBook": "Camarilla",
+      "page": "190",
+      "groupOnly": true
+    },
+    {
+      "id": "advantage-3-check-the-trunk",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Check the Trunk",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Tem acesso a armas e ferramentas avaliadas até Recursos 2 e recebe dois dados para Preparação com itens desse valor.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "119"
+    },
+    {
+      "id": "advantage-3-famous-face",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Famous Face",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Parece-se com alguém famoso; recebe dois dados quando pode usar a semelhança e sofre penalidade de dois dados para passar despercebido.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "118"
+    },
+    {
+      "id": "advantage-3-ingenue",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Ingénue",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Parece inocente e recebe dois dados para evitar suspeitas ou transferir culpa.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "118"
+    },
+    {
+      "id": "advantage-3-luck-of-the-devil",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Luck of the Devil",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por sessão, transfere uma desgraça dirigida a si para alguém próximo, como Aliado ou companheiro de coterie.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "119"
+    },
+    {
+      "id": "advantage-3-nuit-mode",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Nuit Mode",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Pode manter modificações corporais entre noites; disponível apenas com Potência de Sangue 1 ou menos.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "119"
+    },
+    {
+      "id": "advantage-3-remarkable-feature",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Remarkable Feature",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Possui traço físico memorável; recebe dois dados em interações sociais com desconhecidos, mas sofre penalidade ao disfarçar-se.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "118"
+    },
+    {
+      "id": "advantage-3-side-hustler",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Side Hustler",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por sessão, obtém item, informação ou acesso como se tivesse dois pontos em Recursos, Contatos ou Influência.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "119–120"
+    },
+    {
+      "id": "advantage-3-tempered-will",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Tempered Will",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Percebe Dominação ou Presença usadas contra si e uma vez por sessão recebe dois dados para resistir; exige zero pontos em ambas Disciplinas.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "120"
+    },
+    {
+      "id": "advantage-3-untouchable",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Untouchable",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, escapa de punição oficial por crime que levaria à destruição ou expulsão da seita, embora possa sofrer consequências informais.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "120"
+    },
+    {
+      "id": "advantage-3-vessel-recognition",
+      "type": "advantage",
+      "category": "Mérito",
+      "name": "Vessel Recognition",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Com Determinação + Percepção pode farejar se alguém foi alimentado recentemente e, com crítico, se pertence a Rebanho.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "118"
+    },
+    {
+      "id": "advantage-1-bloodhound",
+      "type": "advantage",
+      "category": "Mérito: Alimentação",
+      "name": "Bloodhound",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Detecta a ressonância do sangue humano pelo olfato, com teste de Determinação + Percepção.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "advantage-1-iron-gullet",
+      "type": "advantage",
+      "category": "Mérito: Alimentação",
+      "name": "Iron Gullet",
+      "points": [
+        3
+      ],
+      "requirements": "Indisponível para Ventrue.",
+      "summary": "Pode alimentar-se de sangue frio, rançoso ou plasma fracionado; esse sangue não concede ressonâncias.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "advantage-1-beautiful",
+      "type": "advantage",
+      "category": "Mérito: Aparência",
+      "name": "Beautiful",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Recebe um dado adicional em testes sociais apropriados quando é visto.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "advantage-1-stunning",
+      "type": "advantage",
+      "category": "Mérito: Aparência",
+      "name": "Stunning",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Recebe dois dados adicionais em testes sociais apropriados quando é visto.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "advantage-1-linguistics",
+      "type": "advantage",
+      "category": "Mérito: Idiomas",
+      "name": "Linguistics",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Cada ponto concede um idioma adicional; idiomas de nascimento e da crônica já são fluentes.",
+      "summary": "Fala, escreve e lê fluentemente idiomas adicionais conforme os pontos investidos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "advantage-1-bond-resistance",
+      "type": "advantage",
+      "category": "Mérito: Laços de Sangue",
+      "name": "Bond Resistance",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "Máximo 3 pontos.",
+      "summary": "Cada ponto adiciona um dado para resistir a um Laço de Sangue.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "advantage-1-short-bond",
+      "type": "advantage",
+      "category": "Mérito: Laços de Sangue",
+      "name": "Short Bond",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "A força de Laços de Sangue sobre o personagem diminui mais depressa, reduzindo nas luas cheia e nova se não for renovado.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "advantage-1-unbondable",
+      "type": "advantage",
+      "category": "Mérito: Laços de Sangue",
+      "name": "Unbondable",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Não pode ser submetido a um Laço de Sangue.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "advantage-1-eat-food",
+      "type": "advantage",
+      "category": "Mérito: Mitológico",
+      "name": "Eat Food",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Consegue consumir comida sem esforço e talvez apreciá-la, embora não se nutra e precise expeli-la antes de descansar.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "advantage-1-high-functioning-addict",
+      "type": "advantage",
+      "category": "Mérito: Uso de substâncias",
+      "name": "High-Functioning Addict",
+      "points": [
+        1
+      ],
+      "requirements": "Especifique a substância e a categoria de teste beneficiada.",
+      "summary": "Recebe um dado adicional em uma categoria de testes escolhida ao alimentar-se de alguém sob efeito da substância.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "180"
+    },
+    {
+      "id": "advantage-3-abhorrent-blood",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Abhorrent Blood",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Vampiros interrompem a mordida após o dano inicial. Para continuar bebendo, gastam 2 de Força de Vontade por turno. Mortais e Alquimia de Sangue-Ralo não são afetados.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135–136"
+    },
+    {
+      "id": "advantage-1-anarch-comrades",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Anarch Comrades",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. Incompatível com Shunned by the Anarchs.",
+      "summary": "Uma coterie Anarquista age como Mawla de um ponto enquanto o personagem seguir sua linha.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "advantage-1-camarilla-contact",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Camarilla Contact",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Um recrutador da Camarilla fornece o equivalente a um Mawla de um ponto em troca de informações e serviços.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "advantage-1-catenating-blood",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Catenating Blood",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Pode criar Laços de Sangue e realizar o Abraço como um vampiro comum. Suas crias são Sangues-Ralos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "advantage-1-day-drinker",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Day Drinker",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Sob o sol, sua trilha de Vitalidade fica reduzida à metade, arredondada para cima, e perde os benefícios vampíricos, incluindo Disciplinas. O sol não causa dano por si só e a Fome permanece.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183–184"
+    },
+    {
+      "id": "advantage-1-discipline-affinity",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Discipline Affinity",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Ganha um ponto na Disciplina escolhida na criação. Pode aumentá-la com XP ao custo de Disciplina fora do clã. Ressonância correspondente não concede pontos extras nessa Disciplina.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "184"
+    },
+    {
+      "id": "advantage-3-faith-proof",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Faith-Proof",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "A proximidade com a mortalidade o protege dos efeitos da Fé Verdadeira.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "136"
+    },
+    {
+      "id": "advantage-1-lifelike",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Lifelike",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. Incompatível com Dead Flesh.",
+      "summary": "Mantém batimento cardíaco, consegue comer e desfruta de atividade sexual; exames médicos noturnos comuns não detectam anormalidade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "184"
+    },
+    {
+      "id": "advantage-3-low-appetite",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Low Appetite",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Ao despertar no pôr do sol com Fome 0 ou 1, rola 2 dados para o teste de Despertar e usa o melhor resultado.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "136"
+    },
+    {
+      "id": "advantage-3-lucid-dreamer",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Lucid Dreamer",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Consegue recordar e às vezes controlar sonhos; uma vez por sessão pode pedir uma pista ou prenúncio enquanto dorme de dia.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "136"
+    },
+    {
+      "id": "advantage-3-mortality-s-mien",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Mortality’s Mien",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "A aura parece mortal para quem detecta sobrenaturais; recebe dois dados para parecer mortal por outros meios.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "136"
+    },
+    {
+      "id": "advantage-3-swift-feeder",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Swift Feeder",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Uma vez por cena, sacia uma Fome em um turno e fecha a ferida ao alimentar-se.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "136"
+    },
+    {
+      "id": "advantage-1-thin-blood-alchemist",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Thin-Blood Alchemist",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Começa com um ponto de Alquimia de Sangue-Ralo e uma fórmula; pode aprender mais normalmente com experiência.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "184"
+    },
+    {
+      "id": "advantage-1-vampiric-resilience",
+      "type": "advantage",
+      "category": "Sangue-Ralo",
+      "name": "Vampiric Resilience",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. Incompatível com Mortal Frailty.",
+      "summary": "Sofre dano como vampiro comum, tratando ferimentos perfurantes e cortantes comuns como superficiais.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "184"
+    },
+    {
+      "id": "flaw-3-life-debt",
+      "type": "flaw",
+      "category": "Antecedente: Favores",
+      "name": "Life Debt",
+      "points": [
+        2,
+        3
+      ],
+      "requirements": "",
+      "summary": "Dívida de vida com um vampiro. Vale 2 para neófito, ancilla ou ancião, e 3 para primogênito, conselheiro, Príncipe ou Barão. Um credor de Status alto exerce grande poder sobre o devedor.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "116"
+    },
+    {
+      "id": "flaw-3-major-debt",
+      "type": "flaw",
+      "category": "Antecedente: Favores",
+      "name": "Major Debt",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "",
+      "summary": "Favor maior devido a um vampiro. Vale 1 para neófito ou ancilla, 2 para ancião, primogênito ou conselheiro, e 3 para Príncipe ou Barão. Um credor de Status maior pode exigir um favor uma vez por história.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "116"
+    },
+    {
+      "id": "flaw-3-minor-debt",
+      "type": "flaw",
+      "category": "Antecedente: Favores",
+      "name": "Minor Debt",
+      "points": [
+        1,
+        2
+      ],
+      "requirements": "",
+      "summary": "Favor menor devido a um vampiro. Vale 1 para neófito, ancilla ou ancião e 2 para primogênito, conselheiro, Príncipe ou Barão. Fora da criação, só muda em jogo.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "116"
+    },
+    {
+      "id": "flaw-1-enemies",
+      "type": "flaw",
+      "category": "Antecedentes: Aliados",
+      "name": "Enemies",
+      "points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "requirements": "Definir indivíduo/grupo; o valor do defeito equivale a dois pontos abaixo da eficácia do inimigo.",
+      "summary": "Mortal ou grupo que prejudica o personagem e aparece conforme o Narrador decidir, em geral ao menos uma vez por história. No Livro de Regras, o custo é a Eficácia menos 2 para um inimigo individual. O Players Guide lista a faixa de 1 a 4.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "184–185",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "235"
+        }
+      ]
+    },
+    {
+      "id": "flaw-1-dark-secret",
+      "type": "flaw",
+      "category": "Antecedentes: Fama",
+      "name": "Dark Secret",
+      "points": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "requirements": "O ato permanece conhecido somente por poucas pessoas; concede um ponto a menos que a Infâmia equivalente.",
+      "summary": "Um ato comprometedor ainda é segredo. Vale 1 ponto a menos que a Infâmia equivalente, mantendo o mínimo de 1 ponto.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "187",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "235"
+        }
+      ]
+    },
+    {
+      "id": "flaw-1-infamy",
+      "type": "flaw",
+      "category": "Antecedentes: Fama",
+      "name": "Infamy",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Definir a causa da má reputação; pode ser conhecida publicamente.",
+      "summary": "O personagem é conhecido por um ato terrível. A maioria dos testes de reação fica mais difícil em valor igual ao Defeito, e autoridades podem persegui-lo. O Livro de Regras dá exemplos para 1 e 2 pontos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "187",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "235"
+        }
+      ]
+    },
+    {
+      "id": "flaw-1-despised",
+      "type": "flaw",
+      "category": "Antecedentes: Influência",
+      "name": "Despised",
+      "points": [
+        2
+      ],
+      "requirements": "Escolher grupo ou região que se opõe ao personagem.",
+      "summary": "A oposição reduz em dois dados testes para convencer neutros a apoiar ou favorecer o personagem.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "187"
+    },
+    {
+      "id": "flaw-1-disliked",
+      "type": "flaw",
+      "category": "Antecedentes: Influência",
+      "name": "Disliked",
+      "points": [
+        1
+      ],
+      "requirements": "Escolher grupo/região ou facção que não gosta do personagem.",
+      "summary": "Sofre penalidade de um dado em testes sociais envolvendo o grupo, salvo apoiadores leais.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "187–188"
+    },
+    {
+      "id": "flaw-1-known-blankbody",
+      "type": "flaw",
+      "category": "Antecedentes: Máscara",
+      "name": "Known Blankbody",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Dados biométricos e histórico aparecem em bancos de inteligência e podem revelar que é vampiro.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "190"
+    },
+    {
+      "id": "flaw-1-known-corpse",
+      "type": "flaw",
+      "category": "Antecedentes: Máscara",
+      "name": "Known Corpse",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Pessoas sabem que morreu recentemente e reagem com choque; buscas em bancos de dados também revelam isso.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "190"
+    },
+    {
+      "id": "flaw-1-adversary",
+      "type": "flaw",
+      "category": "Antecedentes: Mawla",
+      "name": "Adversary",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "Descrever quem deseja prejudicar o personagem; não representa o nível de poder do inimigo.",
+      "summary": "Um Cainita hostil interfere nos planos; o Narrador usa outro Trait para medir sua força em oposição direta.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "193"
+    },
+    {
+      "id": "flaw-1-obvious-predator",
+      "type": "flaw",
+      "category": "Antecedentes: Rebanho",
+      "name": "Obvious Predator",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Seu comportamento predatório afugenta humanos: penaliza caça e testes sociais para tranquilizá-los; não pode manter Rebanho.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189–190"
+    },
+    {
+      "id": "flaw-1-destitute",
+      "type": "flaw",
+      "category": "Antecedentes: Recursos",
+      "name": "Destitute",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Não possui dinheiro nem moradia.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "193"
+    },
+    {
+      "id": "flaw-1-no-haven",
+      "type": "flaw",
+      "category": "Antecedentes: Refúgio",
+      "name": "No Haven",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Precisa fazer esforço ou teste para encontrar novo local de descanso a cada manhã.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "188"
+    },
+    {
+      "id": "flaw-1-stalkers",
+      "type": "flaw",
+      "category": "Antecedentes: Retentores",
+      "name": "Stalkers",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Atrai admiradores obsessivos; quando um é afastado, outro tende a aparecer.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "194"
+    },
+    {
+      "id": "flaw-1-shunned",
+      "type": "flaw",
+      "category": "Antecedentes: Status",
+      "name": "Shunned",
+      "points": [
+        2
+      ],
+      "requirements": "Escolher seita ou facção que despreza o personagem.",
+      "summary": "A facção trabalha ativamente contra o personagem.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "194"
+    },
+    {
+      "id": "flaw-1-suspect",
+      "type": "flaw",
+      "category": "Antecedentes: Status",
+      "name": "Suspect",
+      "points": [
+        1
+      ],
+      "requirements": "Caitiff começa com este defeito e não pode comprar Status positivo na criação.",
+      "summary": "A facção o considera indigno de confiança; sofre penalidade de dois dados em testes sociais com ela até reparar o dano.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "194"
+    },
+    {
+      "id": "flaw-3-befouling-vitae",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Befouling Vitae",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Mortais que Abraça ou mata ao alimentar-se retornam como carniçais ou aparições monstruosas e provocam tarefas recorrentes de contenção.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "flaw-3-clan-curse",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Clan Curse",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Sofre a Maldição do clã de seu senhor, à metade da severidade, mínimo 1.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "flaw-3-debt-peon",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Debt Peon",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Deve vários favores a Membro de Status alto; o credor recebe dois dados em combate social e pode cobrar outros favores sob pressão.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "flaw-3-liquidator",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Liquidator",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Sangues-Ralos o evitam; sofre penalidade de dois dados em testes sociais contra eles, exceto Intimidação; incompatível com Uncle Fangs.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "flaw-3-muddled-blood",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Muddled Blood",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Precisa beber sangue de alguém com uma Disciplina antes de comprar pontos nela; incompatível com Favored Blood.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "flaw-3-walking-omen",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Walking Omen",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Adivinhações e presságios da região apontam para você como fonte de desastre; oráculos podem persegui-lo.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "127"
+    },
+    {
+      "id": "flaw-3-word-scarred",
+      "type": "flaw",
+      "category": "Caitiff",
+      "name": "Word-Scarred",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de Caitiff.",
+      "summary": "Texto sobre tradição vampírica cobre sua pele e pode atrair atenção ocultista.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "128"
+    },
+    {
+      "id": "flaw-3-knowledge-hungry",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Knowledge Hungry",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Escolhe um assunto de estudo e precisa resistir com Força de Vontade para não perseguir oportunidades de estudá-lo.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "121"
+    },
+    {
+      "id": "flaw-3-prestation-debts",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Prestation Debts",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Deve dois favores menores a Membro de maior poder; o credor recebe um dado em combate social contra si enquanto mantiver a dívida.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "121"
+    },
+    {
+      "id": "flaw-3-risk-taker",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Risk-Taker",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Quando surge tentação arriscada inédita, sofre dois dados de penalidade até ceder ou a cena acabar.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "121"
+    },
+    {
+      "id": "flaw-3-starving-decay",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Starving Decay",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Com Fome 3 ou mais, o corpo se decompõe; sofre dois dados de penalidade em testes físicos e interações sociais com mortais.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "120"
+    },
+    {
+      "id": "flaw-3-stench",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Stench",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Odor sobrenaturalmente fétido; perde um dado em sedução e dois dados em Furtividade contra quem possa sentir o cheiro.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "120"
+    },
+    {
+      "id": "flaw-3-transparent",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Transparent",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Perde um dado em testes que exijam Subterfúgio e não pode comprar pontos nessa Habilidade.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "120"
+    },
+    {
+      "id": "flaw-3-twice-cursed",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Twice-Cursed",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Sofre também a versão de clã de sua Maldição, além da Maldição normal.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "121"
+    },
+    {
+      "id": "flaw-3-vein-tapper",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Vein Tapper",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Não consegue alimentar-se de mortais quando observado e procura vítimas inconscientes ou drogadas.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "120"
+    },
+    {
+      "id": "flaw-3-weak-willed",
+      "type": "flaw",
+      "category": "Defeito",
+      "name": "Weak-Willed",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Sofre penalidade de um dado em testes sociais contra líder/superior e não pode usar resistência ativa contra Dominação ou Presença.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "121"
+    },
+    {
+      "id": "flaw-3-baneful-blood",
+      "type": "flaw",
+      "category": "Ghoul",
+      "name": "Baneful Blood",
+      "points": [
+        1,
+        2
+      ],
+      "requirements": "Exclusivo de ghoul.",
+      "summary": "Sofre a Maldição do primeiro domitor, um ponto por nível; apenas alguns clãs podem ser escolhidos.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "142"
+    },
+    {
+      "id": "flaw-3-crone-s-curse",
+      "type": "flaw",
+      "category": "Ghoul",
+      "name": "Crone’s Curse",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de ghoul.",
+      "summary": "A vitae envelheceu e enfraqueceu seu corpo: aparenta ao menos uma década a mais e perde uma caixa de Vitalidade.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "142"
+    },
+    {
+      "id": "flaw-3-distressing-fangs",
+      "type": "flaw",
+      "category": "Ghoul",
+      "name": "Distressing Fangs",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de ghoul.",
+      "summary": "Presas estranhas deixam mortais inquietos; perde um dado em testes sociais com eles.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "142"
+    },
+    {
+      "id": "flaw-1-methuselah-s-thirst",
+      "type": "flaw",
+      "category": "Mérito: Alimentação",
+      "name": "Methuselah’s Thirst",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Só sangue de criaturas sobrenaturais sacia completamente a Fome; caso contrário, ela não baixa de 1.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "flaw-1-organovore",
+      "type": "flaw",
+      "category": "Mérito: Alimentação",
+      "name": "Organovore",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Só sacia Fome com carne e órgãos humanos; apenas o coração pode fornecer Ressonância.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "flaw-1-prey-exclusion",
+      "type": "flaw",
+      "category": "Mérito: Alimentação",
+      "name": "Prey Exclusion",
+      "points": [
+        1
+      ],
+      "requirements": "Definir uma classe de presa que se recusa a caçar.",
+      "summary": "Alimentar-se da classe excluída causa Máculas como violar uma Convicção; testemunhar isso também pode causá-las.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181–182"
+    },
+    {
+      "id": "flaw-1-vegan",
+      "type": "flaw",
+      "category": "Mérito: Alimentação",
+      "name": "Vegan",
+      "points": [
+        2
+      ],
+      "requirements": "Indisponível para Ventrue.",
+      "summary": "Alimenta-se apenas de sangue animal; beber sangue humano custa dois pontos de Força de Vontade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "flaw-1-archaic",
+      "type": "flaw",
+      "category": "Mérito: Anacronismo",
+      "name": "Archaic",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de ancillae ou vampiros mais antigos.",
+      "summary": "Não consegue usar computadores nem celulares e tem Tecnologia 0; o Narrador pode penalizar outros testes com tecnologia moderna.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "180"
+    },
+    {
+      "id": "flaw-1-living-in-the-past",
+      "type": "flaw",
+      "category": "Mérito: Anacronismo",
+      "name": "Living in the Past",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de ancillae ou vampiros mais antigos.",
+      "summary": "Crenças morais antiquadas provocam rejeição social e penalidade em testes sociais ligados a elas, exceto entre vampiros mais velhos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "180"
+    },
+    {
+      "id": "flaw-1-repulsive",
+      "type": "flaw",
+      "category": "Mérito: Aparência",
+      "name": "Repulsive",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Perde dois dados em testes sociais apropriados quando é visto.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "flaw-1-ugly",
+      "type": "flaw",
+      "category": "Mérito: Aparência",
+      "name": "Ugly",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Perde um dado em testes sociais apropriados quando é visto.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "flaw-1-illiterate",
+      "type": "flaw",
+      "category": "Mérito: Idiomas",
+      "name": "Illiterate",
+      "points": [
+        2
+      ],
+      "requirements": "Não pode ler nem escrever.",
+      "summary": "Acadêmicos e Ciências ficam limitadas a 1, sem especialidades ligadas a conhecimento moderno.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "flaw-1-bond-junkie",
+      "type": "flaw",
+      "category": "Mérito: Laços de Sangue",
+      "name": "Bond Junkie",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Perde um dado nos testes para agir contra um Laço de Sangue.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "flaw-1-bondslave",
+      "type": "flaw",
+      "category": "Mérito: Laços de Sangue",
+      "name": "Bondslave",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Fica vinculado ao primeiro gole do sangue de outra pessoa, em vez de após três goles.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "180"
+    },
+    {
+      "id": "flaw-1-long-bond",
+      "type": "flaw",
+      "category": "Mérito: Laços de Sangue",
+      "name": "Long Bond",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "A força dos Laços de Sangue diminui mais lentamente: um ponto a cada três meses sem renovação.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "181"
+    },
+    {
+      "id": "flaw-1-folkloric-bane",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Folkloric Bane",
+      "points": [
+        0
+      ],
+      "requirements": "Escolher uma maldição folclórica, como luz ultravioleta, prata ou água benta.",
+      "summary": "Sofre dano agravado de uma maldição folclórica escolhida.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "groupOnly": true
+    },
+    {
+      "id": "flaw-1-folkloric-block",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Folkloric Block",
+      "points": [
+        0
+      ],
+      "requirements": "Escolher um bloqueio; cada bloqueio adicional é outro ponto de defeito.",
+      "summary": "Diante do bloqueio folclórico escolhido, precisa recuar ou gastar Força de Vontade para atravessá-lo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "groupOnly": true
+    },
+    {
+      "id": "flaw-1-stake-bait",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Stake Bait",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Morre definitivamente ao ser estacado no coração, em vez de entrar em torpor.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "flaw-1-stigmata",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Stigmata",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Sangra de feridas abertas nas mãos, pés e testa ao chegar a Fome 4, atraindo atenção e deixando rastros.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "flaw-1-addiction",
+      "type": "flaw",
+      "category": "Mérito: Uso de substâncias",
+      "name": "Addiction",
+      "points": [
+        1
+      ],
+      "requirements": "Especifique a substância.",
+      "summary": "Perde um dado na maioria dos testes até alimentar-se de alguém sob efeito da droga; ações para obtê-la não sofrem a penalidade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "180"
+    },
+    {
+      "id": "flaw-1-hopeless-addiction",
+      "type": "flaw",
+      "category": "Mérito: Uso de substâncias",
+      "name": "Hopeless Addiction",
+      "points": [
+        2
+      ],
+      "requirements": "Especifique a substância.",
+      "summary": "Perde dois dados na maioria dos testes até alimentar-se de alguém sob efeito da droga; ações para obtê-la não sofrem a penalidade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "179"
+    },
+    {
+      "id": "flaw-1-baby-teeth",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Baby Teeth",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Não desenvolveu presas funcionais e precisa cortar a vítima ou retirar o sangue com seringa.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "flaw-1-bestial-temper",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Bestial Temper",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Segue as regras normais de um vampiro para testes de frenesi.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182"
+    },
+    {
+      "id": "flaw-1-branded-by-the-camarilla",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Branded by the Camarilla",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Carrega marca permanente feita pela Camarilla e vive sob vigilância e risco de perseguição.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182–183"
+    },
+    {
+      "id": "flaw-1-clan-curse",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Clan Curse",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. A Perdição Brujah ou Gangrel exige Bestial Temper, e a Tremere exige Catenating Blood.",
+      "summary": "Escolhe uma Perdição de clã e sofre seus efeitos com Gravidade da Perdição 1.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "flaw-1-dead-flesh",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Dead Flesh",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. Incompatível com Lifelike.",
+      "summary": "Exames identificam o personagem como morto. Sofre −1 dado em testes Sociais presenciais com mortais.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "flaw-3-heliophobia",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Heliophobia",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Teme a luz do sol como vampiro pleno e pode sofrer frenesi de terror diante dela.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-1-mortal-frailty",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Mortal Frailty",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. Incompatível com Vampiric Resilience.",
+      "summary": "Não pode despertar o Sangue para se curar e recupera-se como mortal.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "flaw-3-night-terrors",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Night Terrors",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Uma vez por sessão, pesadelos invadem a vigília durante estresse e impõem penalidade de um dado às ações pelo resto da cena.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-3-plague-bearer",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Plague Bearer",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Ao se alimentar, role 1 dado por ponto de Fome saciado. Um resultado 1 pode causar doença ou transmiti-la à vítima. Para se curar, precisa saciar a Fome até 0 em alguém com sistema imune funcional.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-1-shunned-by-the-anarchs",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Shunned by the Anarchs",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo. Incompatível com Anarch Comrades.",
+      "summary": "Os Anarquistas da região o rejeitam e preferem entregá-lo à Camarilla a ajudá-lo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "flaw-3-sloppy-drinker",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Sloppy Drinker",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Ao se alimentar, role Destreza + Medicina com dificuldade igual à Fome saciada para fechar a mordida. Em caso de falha, a ferida pode denunciar a alimentação ou causar sangramento grave.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-3-sun-faded",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Sun-Faded",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Luz solar impede o uso de Disciplinas e encerra poderes ativos, inclusive Alquimia. Em ambiente interno sem luz solar, usá-los de dia sofre −2 dados.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-3-supernatural-tell",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Supernatural Tell",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Outras entidades sobrenaturais percebem sua presença; sofre penalidade de dois dados em Furtividade contra elas.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-3-twilight-presence",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Twilight Presence",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Mortais e Membros sentem desconforto; sofre penalidade de um dado em testes sociais contra todos exceto outros Sangues-Ralos.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-3-unending-hunger",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Unending Hunger",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Ao alimentar-se numa cena, sacia uma Fome a menos que outros Sangues-Ralos, uma vez por cena.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "135"
+    },
+    {
+      "id": "flaw-1-vitae-dependency",
+      "type": "flaw",
+      "category": "Sangue-Ralo",
+      "name": "Vitae Dependency",
+      "points": [
+        0
+      ],
+      "requirements": "Exclusivo de Sangue-Ralo. Na criação, escolha de 1 a 3 Méritos e o mesmo número de Defeitos de Sangue-Ralo.",
+      "summary": "Precisa saciar pelo menos 1 de Fome com vitae por semana para manter Disciplinas, inclusive Alquimia. Alimentar-se dessa forma restaura o acesso perdido.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "183"
+    },
+    {
+      "id": "advantage-1-cobbler",
+      "type": "advantage",
+      "category": "Antecedentes: Máscara",
+      "name": "Cobbler",
+      "points": [
+        1
+      ],
+      "requirements": "Requer Máscara 2.",
+      "summary": "Consegue criar ou obter identidades falsas; a criação leva três dias por ponto, a obtenção um dia por ponto e exige contrapartida.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "192",
+      "parentId": "advantage-1-mask"
+    },
+    {
+      "id": "advantage-1-zeroed",
+      "type": "advantage",
+      "category": "Antecedentes: Máscara",
+      "name": "Zeroed",
+      "points": [
+        1
+      ],
+      "requirements": "Requer Máscara 2.",
+      "summary": "Alguém em posição de poder apagou os registros reais; oficialmente, o personagem não existe.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "192",
+      "parentId": "advantage-1-mask"
+    },
+    {
+      "id": "advantage-3-business-establishment",
+      "type": "advantage",
+      "category": "Antecedente: Refúgio",
+      "name": "Business Establishment",
+      "points": [
+        2,
+        3
+      ],
+      "requirements": "Escolha intrusão financeira ou criminal quando adquirir.",
+      "summary": "A renda do negócio pode substituir Recursos de valor igual quando fizer sentido, sem somar os dois. Ganha 2 dados em testes ligados ao negócio ou a estar preparado. O movimento reduz em 1 a pontuação base de Refúgio para privacidade e o tipo de segurança escolhido. Com 2 pontos é um negócio local forte ou filial nacional. Com 3 é dominante no local ou filial internacional.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "112",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-cell",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Cell",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Indisponível em refúgios pequenos. A capacidade de 32 exige um refúgio muito grande.",
+      "summary": "Possui uma área trancada para prisioneiros; pontos adicionais dobram a capacidade ou aumentam a dificuldade de fuga.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-3-furcus",
+      "type": "advantage",
+      "category": "Antecedente: Refúgio",
+      "name": "Furcus",
+      "points": [
+        1,
+        2,
+        3
+      ],
+      "requirements": "Ao adquirir, escolha Rituais de Feitiçaria de Sangue ou Cerimônias de Oblivion.",
+      "summary": "Adiciona 1 dado por ponto aos testes de Rituais ou Cerimônias realizados no local. Falhas bestiais podem ter consequências sobrenaturais.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "112",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-hidden-armory",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Hidden Armory",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Refúgio próprio.",
+      "summary": "Cada ponto acrescenta uma reserva com uma pistola, uma arma longa e munição, tão difícil de descobrir quanto o refúgio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-laboratory",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Laboratory",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Indisponível em refúgios pequenos.",
+      "summary": "Cada ponto dá um dado a testes ligados a uma especialidade de Ciência/Tecnologia ou Alquimia thin-blood por Fixatio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-library",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Library",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Refúgios pequenos permitem no máximo 1 ponto deste Mérito.",
+      "summary": "Cada ponto dá um dado a pesquisas em uma especialidade de Acadêmicos, Investigação ou Ocultismo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-location",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Location",
+      "points": [
+        1
+      ],
+      "requirements": "Refúgio próprio.",
+      "summary": "Refúgio em área exclusiva, na Zona ou em outro local estratégico.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "233"
+        }
+      ],
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-luxury",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Luxury",
+      "points": [
+        1
+      ],
+      "requirements": "Refúgio próprio.",
+      "summary": "Decoração cara concede dois dados em testes sociais com visitantes mortais; sem Recursos 3, foi obtida ilegalmente.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "233"
+        }
+      ],
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-3-machine-shop",
+      "type": "advantage",
+      "category": "Antecedente: Refúgio",
+      "name": "Machine Shop",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Refúgio pequeno limita o bônus a uma especialidade de Ofícios. Equipamento incomum pode exigir Recursos 3 ou justificativa.",
+      "summary": "Oficina acrescenta 1 dado por ponto a testes para construir, desmontar ou consertar equipamentos. Com 3 pontos, pode incluir um incinerador.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "113",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-postern",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Postern",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Refúgio próprio.",
+      "summary": "Possui saída discreta; cada ponto concede um dado para escapar de vigilância perto do refúgio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-security-system",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Security System",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Refúgio próprio.",
+      "summary": "Cada ponto dá um dado para resistir ou alertar sobre entrada não autorizada.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-surgery",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Surgery",
+      "points": [
+        1
+      ],
+      "requirements": "Indisponível em refúgios pequenos.",
+      "summary": "Uma sala equipada para cirurgia de campo; concede dois dados a testes relevantes, geralmente Medicina, no refúgio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "234"
+        }
+      ],
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-warding",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Warding",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "O Narrador pode exigir Ocultismo 3 ou Feitiçaria de Sangue.",
+      "summary": "Cada ponto dá um dado para resistir a sondagem sobrenatural; outros limites são acordados com o Narrador.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-1-watchmen",
+      "type": "advantage",
+      "category": "Antecedentes: Refúgio",
+      "name": "Watchmen",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Refúgio próprio.",
+      "summary": "Cada ponto fornece quatro guardas mortais médios e um chefe talentoso.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "189",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "flaw-1-compromised",
+      "type": "flaw",
+      "category": "Antecedentes: Refúgio",
+      "name": "Compromised",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "O refúgio já foi invadido e pode estar sob vigilância; invasores ganham dois dados para penetrá-lo ou observá-lo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "188",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "flaw-1-creepy",
+      "type": "flaw",
+      "category": "Antecedentes: Refúgio",
+      "name": "Creepy",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "A aparência do refúgio alarma vizinhos; testes sociais para seduzir ou tranquilizar visitantes sofrem penalidade de dois dados.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "188",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "flaw-1-haunted",
+      "type": "flaw",
+      "category": "Antecedentes: Refúgio",
+      "name": "Haunted",
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "requirements": "Definir manifestação sobrenatural; cada ponto agrava a penalidade mínima em um dado nos testes afetados dentro do local.",
+      "summary": "Uma manifestação sobrenatural fora de controle afeta o Refúgio. O Narrador define as consequências, com pelo menos −1 dado por ponto do Defeito nos testes afetados.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "188–189",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "236"
+        }
+      ],
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "flaw-3-shared",
+      "type": "flaw",
+      "category": "Antecedente: Refúgio",
+      "name": "Shared",
+      "points": [
+        1,
+        2
+      ],
+      "requirements": "",
+      "summary": "Com 1 ponto, outros vampiros dividem o Refúgio ou o personagem pode perder o local quando um novo ocupante chegar. Com 2, há um proprietário vampiro que pode entrar, vetar mudanças e exigir serviços.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "113",
+      "parentId": "advantage-1-haven"
+    },
+    {
+      "id": "advantage-2-bankers-of-dunsirn-money-dictates",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Money Dictates",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe Status Hecata 3. Uma vez por crônica, pode dar a cada Hecata +2 Recursos ou remover todos os Recursos deles por uma história; removê-los cria Defeito de Adversário por uma crônica para um vampiro roubado.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "220",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "223"
+        }
+      ],
+      "parentId": "loresheet-bankers-of-dunsirn"
+    },
+    {
+      "id": "advantage-2-bankers-of-dunsirn-money-enhances",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Money Enhances",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +1 dado em testes nos quais possa usar seu próprio equipamento.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "220",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "223"
+        }
+      ],
+      "parentId": "loresheet-bankers-of-dunsirn"
+    },
+    {
+      "id": "advantage-2-bankers-of-dunsirn-money-multiplies",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Money Multiplies",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe Recursos +3, até o máximo 5; alguém da coterie remove Destituído e compra Recursos por 2 XP por ponto.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "220",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "223"
+        }
+      ],
+      "parentId": "loresheet-bankers-of-dunsirn"
+    },
+    {
+      "id": "advantage-2-bankers-of-dunsirn-money-obfuscates",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Money Obfuscates",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe Mask 2 gratuito para criar identidade alternativa; precisa manter essa identidade ao menos uma vez por história.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "220",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "223"
+        }
+      ],
+      "parentId": "loresheet-bankers-of-dunsirn"
+    },
+    {
+      "id": "advantage-2-bankers-of-dunsirn-money-talks",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Money Talks",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por história, obtém informação como se tivesse Contatos em nível igual a Recursos, por uma cena.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "220",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "223"
+        }
+      ],
+      "parentId": "loresheet-bankers-of-dunsirn"
+    },
+    {
+      "id": "advantage-1-cainite-heresy-counter-inquisition",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Counter-Inquisition",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Consegue detectar Fé Verdadeira em humanos; se precisar testar, usa Determinação mais sua maior graduação na Heresia Cainita.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "384",
+      "parentId": "loresheet-cainite-heresy"
+    },
+    {
+      "id": "advantage-1-cainite-heresy-hand-of-the-heresy",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Hand of the Heresy",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Recebe três pontos distribuídos entre Aliados, Rebanho, Mawla e Retentores; pode também carregar Segredo Sombrio ligado à Heresia.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "384",
+      "parentId": "loresheet-cainite-heresy"
+    },
+    {
+      "id": "advantage-1-cainite-heresy-let-he-who-hath-understanding",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Let He Who Hath Understanding",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, o Narrador fornece uma pista para compreender, investigar ou detectar ações ou planos da Heresia Cainita.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "384",
+      "parentId": "loresheet-cainite-heresy"
+    },
+    {
+      "id": "advantage-1-cainite-heresy-red-celebrant",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Red Celebrant",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Conhece os ingredientes e ritos para induzir o Pentecostes Vermelho numa congregação uma vez por história.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "384",
+      "parentId": "loresheet-cainite-heresy"
+    },
+    {
+      "id": "advantage-1-cainite-heresy-the-one-named-in-prophecy",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The One Named in Prophecy",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "A Heresia o considera peça central de seus planos; uma vez por história pode determinar vencedor de conflito social se justificar o desfecho.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "384",
+      "parentId": "loresheet-cainite-heresy"
+    },
+    {
+      "id": "advantage-2-calling-the-family-reunion-dealmaker",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Dealmaker",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata",
+      "summary": "Um ancião influente Hecata lhe deve favor e equivale a Mawla 5, mas pode tornar-se Adversário se os segredos do acordo vierem à tona.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "228",
+      "parentId": "loresheet-calling-the-family-reunion"
+    },
+    {
+      "id": "advantage-2-calling-the-family-reunion-hiding-the-bodies",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Hiding the Bodies",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata",
+      "summary": "Uma vez por história pode cobrar de um ancião Hecata devedor um favor menor; uma vez por crônica, pode quitar a dívida em troca de favor maior.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "228",
+      "parentId": "loresheet-calling-the-family-reunion"
+    },
+    {
+      "id": "advantage-2-calling-the-family-reunion-spiritual-assault",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Spiritual Assault",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata",
+      "summary": "Ao usar Cerimônia de Oblivion contra espectro ou fantasma hostil, você ou quem consulta você obtém +2 sucessos automáticos.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "228",
+      "parentId": "loresheet-calling-the-family-reunion"
+    },
+    {
+      "id": "advantage-2-calling-the-family-reunion-the-kids-table",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Kids' Table",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata",
+      "summary": "Ganha +2 dados em Persuasão contra Hecata que tentem reabrir antigas disputas, por ter presenciado as negociações da Reunião.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "228",
+      "parentId": "loresheet-calling-the-family-reunion"
+    },
+    {
+      "id": "advantage-2-calling-the-family-reunion-updating-the-rolodex",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Updating the Rolodex",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata",
+      "summary": "Ao pedir informações ou pequenos favores, conta com Status 3 dentro do clã Hecata.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "228",
+      "parentId": "loresheet-calling-the-family-reunion"
+    },
+    {
+      "id": "advantage-4-carmelita-neillson-ancestor-s-tomb",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Ancestor's Tomb",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Enquanto protege o suposto túmulo de um ancestral, pode pedir a Carmelita um favor maior uma vez por história.",
+      "sourceBook": "Camarilla",
+      "page": "184",
+      "parentId": "loresheet-carmelita-neillson"
+    },
+    {
+      "id": "advantage-4-carmelita-neillson-interview-with-the-methuselah",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Interview With the Methuselah",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode pedir ao Narrador um segredo de clã revelado em gravação de entrevista com vampiro antiquíssimo; isso lhe dá vantagem sobre o vampiro e o clã em questão.",
+      "sourceBook": "Camarilla",
+      "page": "184",
+      "parentId": "loresheet-carmelita-neillson"
+    },
+    {
+      "id": "advantage-4-carmelita-neillson-neillson-library",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Neillson Library",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "É curador ou guardião de uma biblioteca que funciona como Refúgio 2 e Biblioteca 2.",
+      "sourceBook": "Camarilla",
+      "page": "184",
+      "parentId": "loresheet-carmelita-neillson"
+    },
+    {
+      "id": "advantage-4-carmelita-neillson-the-art-of-story",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Art of Story",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Vampiros, especialmente Toreador, tendem a ouvir suas histórias sobre fatos históricos, mitos e lendas independentemente da relação com você.",
+      "sourceBook": "Camarilla",
+      "page": "184",
+      "parentId": "loresheet-carmelita-neillson"
+    },
+    {
+      "id": "advantage-4-carmelita-neillson-the-art-of-will",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Art of Will",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Um objeto de arte ou relíquia confiado por Neillson inspira você; após uma hora de meditação e teste de Determinação + Acadêmicos (Dificuldade 5), desperta com +1 Força de Vontade. Uma vez por sessão.",
+      "sourceBook": "Camarilla",
+      "page": "184",
+      "parentId": "loresheet-carmelita-neillson"
+    },
+    {
+      "id": "advantage-1-carna-book-of-the-grave-war",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Book of the Grave-War",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "O livro concede sucesso automático em testes de Ocultismo sobre Gehenna e rompe laços com anciões; enquanto o possuir e seguir seus ensinamentos, é inlaçável, mas sofre paranoia e hostilidade Tremere.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "385",
+      "parentId": "loresheet-carna"
+    },
+    {
+      "id": "advantage-1-carna-embrace-the-vision",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Embrace the Vision",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Recebe um dado adicional em testes de Força de Vontade perto de outros integrantes da Casa Carna.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "385",
+      "parentId": "loresheet-carna"
+    },
+    {
+      "id": "advantage-1-carna-reimagined-bond",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Reimagined Bond",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Pode criar um Laço de Sangue temporário entre si, Carna e um alvo por meio de relação sexual e magia de Carna.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "385",
+      "parentId": "loresheet-carna"
+    },
+    {
+      "id": "advantage-1-carna-the-rebel-trail",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Rebel Trail",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Pode testar Força de Vontade para ignorar o risco de sofrer Laço de Sangue.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "385",
+      "parentId": "loresheet-carna"
+    },
+    {
+      "id": "advantage-1-carna-unorthodox-rituals",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Unorthodox Rituals",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, realiza um ritual conhecido sem gastar Sangue; um crítico bagunçado causa perturbação até o fim da história.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "385",
+      "parentId": "loresheet-carna"
+    },
+    {
+      "id": "advantage-2-child-of-the-angel-michael-hedonistic-pleasure",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Hedonistic Pleasure",
+      "points": [
+        3
+      ],
+      "requirements": "Indisponível para personagens Nosferatu",
+      "summary": "Recebe +2 dados para conseguir drogas, encontros/parceiros sexuais ou convites a festas; também recebe Fama 2 ou Status 2.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "229",
+      "parentId": "loresheet-child-of-the-angel-michael"
+    },
+    {
+      "id": "advantage-2-child-of-the-angel-michael-michael-s-calling",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Michael's Calling",
+      "points": [
+        4
+      ],
+      "requirements": "Indisponível para personagens Nosferatu",
+      "summary": "Uma vez por história, usa os Antecedentes pertinentes de um membro do culto como se fossem seus.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "229",
+      "parentId": "loresheet-child-of-the-angel-michael"
+    },
+    {
+      "id": "advantage-2-child-of-the-angel-michael-outer-beauty",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Outer Beauty",
+      "points": [
+        2
+      ],
+      "requirements": "Indisponível para personagens Nosferatu",
+      "summary": "Recebe a Qualidade Aparência 4, mesmo após a criação; torna-se muito reconhecível e precisa disfarçar-se para evitar atenção.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "229",
+      "parentId": "loresheet-child-of-the-angel-michael"
+    },
+    {
+      "id": "advantage-2-child-of-the-angel-michael-the-great-and-the-good",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Great and the Good",
+      "points": [
+        1
+      ],
+      "requirements": "Indisponível para personagens Nosferatu",
+      "summary": "Distribua gratuitamente 2 pontos entre Contatos, Fama, Rebanho e Influência; os seguidores tendem ao fanatismo perigoso.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "229",
+      "parentId": "loresheet-child-of-the-angel-michael"
+    },
+    {
+      "id": "advantage-2-child-of-the-angel-michael-wiping-away-the-stains",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Wiping Away the Stains",
+      "points": [
+        5
+      ],
+      "requirements": "Indisponível para personagens Nosferatu",
+      "summary": "Uma vez por história, gasta Força de Vontade para remover uma Mancha de outro vampiro após uma hora de atividade hedonista compartilhada.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "229",
+      "parentId": "loresheet-child-of-the-angel-michael"
+    },
+    {
+      "id": "advantage-2-children-of-tenochtitlan-forward-thinking",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Forward Thinking",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por história, pode repetir qualquer teste de Perícia; ganha uma repetição gratuita por cena ao agir contra outro Hecata e, contra Harbingers of Skulls, +1 sucesso nessa repetição.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "221",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "224"
+        }
+      ],
+      "parentId": "loresheet-children-of-tenochtitlan"
+    },
+    {
+      "id": "advantage-2-children-of-tenochtitlan-ghostly-instincts",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Ghostly Instincts",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +2 dados em testes de Cerimônia de Oblivion ligados a invocar, controlar ou destruir fantasmas.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "221",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "224"
+        }
+      ],
+      "parentId": "loresheet-children-of-tenochtitlan"
+    },
+    {
+      "id": "advantage-2-children-of-tenochtitlan-hiding-from-the-wolf",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Hiding from the Wolf",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +1 dado em testes para se esconder, inclusive com Disciplinas ou Cerimônias.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "221",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "224"
+        }
+      ],
+      "parentId": "loresheet-children-of-tenochtitlan"
+    },
+    {
+      "id": "advantage-2-children-of-tenochtitlan-necromantic-prodigy",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Necromantic Prodigy",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe 2 sucessos automáticos em testes necessários para ativar Cerimônias necromânticas de Oblivion.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "221",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "224"
+        }
+      ],
+      "parentId": "loresheet-children-of-tenochtitlan"
+    },
+    {
+      "id": "advantage-2-children-of-tenochtitlan-next-in-line",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Next in Line",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe Status Hecata +2 e um aliado entre os anziani que atua como Mawla 5 uma vez a cada duas histórias.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "221",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "224"
+        }
+      ],
+      "parentId": "loresheet-children-of-tenochtitlan"
+    },
+    {
+      "id": "advantage-1-convention-of-thorns-convention-secrets",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Convention Secrets",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Recebe um dado em testes sociais com Membros presentes à Convenção, conhece segredos valiosos e pode perguntar uma vez por história quem precisa deles.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "387",
+      "parentId": "loresheet-convention-of-thorns"
+    },
+    {
+      "id": "advantage-1-convention-of-thorns-new-traditions",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "New Traditions",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Pode apresentar uma nova Tradição ou emenda ao Círculo Interno e será ouvido sem prejulgamento.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "387",
+      "parentId": "loresheet-convention-of-thorns"
+    },
+    {
+      "id": "advantage-1-convention-of-thorns-prospective-justicar",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Prospective Justicar",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Conta com apoio político poderoso para tornar-se o próximo Justicar de seu clã.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "387",
+      "parentId": "loresheet-convention-of-thorns"
+    },
+    {
+      "id": "advantage-1-convention-of-thorns-thorns-historian",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Thorns Historian",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, pergunta ao Narrador um fato conhecido sobre a Convenção de Espinhos e seus pactos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "387",
+      "parentId": "loresheet-convention-of-thorns"
+    },
+    {
+      "id": "advantage-1-convention-of-thorns-tradition-master",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Tradition Master",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por crônica, invoca leis marginais ou propostas não aceitas em domínios simpáticos às antigas propostas.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "387",
+      "parentId": "loresheet-convention-of-thorns"
+    },
+    {
+      "id": "advantage-1-descendant-of-hardestadt-hardestadt-s-heir",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Hardestadt’s Heir",
+      "points": [
+        5
+      ],
+      "requirements": "Exclusivo de Ventrue.",
+      "summary": "Possui um documento que o indica como sucessor. Assumir o nome de Hardestadt reivindica a liderança da Camarilla e atrai a oposição dos Anarquistas.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "390",
+      "parentId": "loresheet-descendant-of-hardestadt"
+    },
+    {
+      "id": "advantage-1-descendant-of-hardestadt-line-to-the-founders",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Line to the Founders",
+      "points": [
+        4
+      ],
+      "requirements": "Exclusivo de Ventrue.",
+      "summary": "Uma vez por crônica, pode procurar um fundador da Camarilla. A resposta depende da importância do pedido.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "390",
+      "parentId": "loresheet-descendant-of-hardestadt"
+    },
+    {
+      "id": "advantage-1-descendant-of-hardestadt-supreme-leader",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Supreme Leader",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Ventrue.",
+      "summary": "Uma vez por história, envia outras pessoas ao perigo sem a penalidade correspondente na parada de dados.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "390",
+      "parentId": "loresheet-descendant-of-hardestadt"
+    },
+    {
+      "id": "advantage-1-descendant-of-hardestadt-ventrue-pillar",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Ventrue Pillar",
+      "points": [
+        3
+      ],
+      "requirements": "Exclusivo de Ventrue.",
+      "summary": "Tem sempre Status 3 entre os Ventrue, independentemente de sua posição em outros grupos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "390",
+      "parentId": "loresheet-descendant-of-hardestadt"
+    },
+    {
+      "id": "advantage-1-descendant-of-hardestadt-voice-of-hardestadt",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Voice of Hardestadt",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de Ventrue.",
+      "summary": "Consegue se fazer ouvido acima do ruído e chamar a atenção, ainda que a reação dependa do que disser.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "390",
+      "parentId": "loresheet-descendant-of-hardestadt"
+    },
+    {
+      "id": "advantage-1-descendant-of-helena-divine-purity",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Divine Purity",
+      "points": [
+        4
+      ],
+      "requirements": "Exclusivo de Toreador.",
+      "summary": "Ganha 2 dados em testes para evitar a culpa pelas próprias ações.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "391",
+      "parentId": "loresheet-descendant-of-helena"
+    },
+    {
+      "id": "advantage-1-descendant-of-helena-embrace-the-stereotype",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Embrace the Stereotype",
+      "points": [
+        3
+      ],
+      "requirements": "Exclusivo de Toreador.",
+      "summary": "Uma vez por história, pode dar uma festa que aumenta em 2 o Status, a Influência ou ambos com os convidados enquanto ela durar.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "391",
+      "parentId": "loresheet-descendant-of-helena"
+    },
+    {
+      "id": "advantage-1-descendant-of-helena-real-talent",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Real Talent",
+      "points": [
+        2
+      ],
+      "requirements": "Exclusivo de Toreador.",
+      "summary": "Escolhe Ofícios, Etiqueta ou Performance. Melhorar essa Perícia custa metade do XP normal, arredondado para baixo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "391",
+      "parentId": "loresheet-descendant-of-helena"
+    },
+    {
+      "id": "advantage-1-descendant-of-helena-skin-deep",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Skin-Deep",
+      "points": [
+        1
+      ],
+      "requirements": "Exclusivo de Toreador.",
+      "summary": "Uma vez por história, invocar o nome de Helena diante de quem a conhece eleva em 1 o Status efetivo na conversa.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "391",
+      "parentId": "loresheet-descendant-of-helena"
+    },
+    {
+      "id": "advantage-1-descendant-of-helena-succubus-club-franchise",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Succubus Club Franchise",
+      "points": [
+        5
+      ],
+      "requirements": "Exclusivo de Toreador.",
+      "summary": "Tem licença para abrir uma filial. Enquanto o clube funcionar, o Domínio da coterie ganha 2 de Chasse e o personagem distribui 4 pontos entre Recursos, Fama e Status entre vampiros.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "391",
+      "parentId": "loresheet-descendant-of-helena"
+    },
+    {
+      "id": "advantage-2-descendants-of-the-baron-csi-shit",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "CSI Shit",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Ao examinar cuidadosamente um cadáver mortal, identifica imediatamente a causa da morte; pode testar mesmo se a causa foi ocultada sobrenaturalmente.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "222",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "229"
+        }
+      ],
+      "parentId": "loresheet-descendants-of-the-baron"
+    },
+    {
+      "id": "advantage-2-descendants-of-the-baron-exquisite-corpse",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Exquisite Corpse",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por sessão, assume a aparência e o odor atual de um cadáver que tocou; observadores podem detectar erros com Determinação + Sentidos contra sua Determinação.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "222",
+      "parentId": "loresheet-descendants-of-the-baron"
+    },
+    {
+      "id": "advantage-2-descendants-of-the-baron-hollow-inside",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Hollow Inside",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Não sofre a penalidade de 2 dados em pools relevantes por estar fisicamente debilitado, mas ainda sofre a penalidade por Força de Vontade debilitada.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "222",
+      "parentId": "loresheet-descendants-of-the-baron"
+    },
+    {
+      "id": "advantage-2-descendants-of-the-baron-my-setite-friend",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "My Setite Friend",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Tem contato no Ministério e pode pedir um favor por história, equivalente a 3 pontos de Antecedentes apropriados, como Aliados, Influência ou Recursos.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "222",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "229"
+        }
+      ],
+      "parentId": "loresheet-descendants-of-the-baron"
+    },
+    {
+      "id": "advantage-2-descendants-of-the-baron-the-silk-hat",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Silk Hat",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Tem o efeito de Mawla 5 até aceitar o posto sucessório do Barão; ajuda chega de modos enigmáticos.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "222",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "229"
+        }
+      ],
+      "parentId": "loresheet-descendants-of-the-baron"
+    },
+    {
+      "id": "advantage-4-fatima-al-faqadi-extended-web",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Extended Web",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Pode alocar 3 pontos entre Aliados, Contatos e Mentor para membros da Rede; eles ajudam ou treinam mediante pagamento, frequentemente alto.",
+      "sourceBook": "Camarilla",
+      "page": "185",
+      "parentId": "loresheet-fatima-al-faqadi"
+    },
+    {
+      "id": "advantage-4-fatima-al-faqadi-missed-hit",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Missed Hit",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Recebe Status 2 e +1 dado em pools Sociais quando sua história de sobrevivência a uma tentativa de assassinato puder ajudar.",
+      "sourceBook": "Camarilla",
+      "page": "185",
+      "parentId": "loresheet-fatima-al-faqadi"
+    },
+    {
+      "id": "advantage-4-fatima-al-faqadi-open-contract",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Open Contract",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Fatima aceita eliminar um oponente à sua escolha; sucesso provável, mas não garantido.",
+      "sourceBook": "Camarilla",
+      "page": "185",
+      "parentId": "loresheet-fatima-al-faqadi"
+    },
+    {
+      "id": "advantage-4-fatima-al-faqadi-recognized-judge",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Recognized Judge",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Em domínio fora da Camarilla, pode declarar formalmente julgamento e executar um Membro sem retaliação aberta da seita governante; represálias sutis ainda são possíveis.",
+      "sourceBook": "Camarilla",
+      "page": "185",
+      "parentId": "loresheet-fatima-al-faqadi"
+    },
+    {
+      "id": "advantage-4-fatima-al-faqadi-weapons-locker",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Weapons Locker",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Uma vez por crônica, usa seu conhecimento de um esconderijo de armas para obter uma arma portátil à escolha, com aprovação do Narrador.",
+      "sourceBook": "Camarilla",
+      "page": "185",
+      "parentId": "loresheet-fatima-al-faqadi"
+    },
+    {
+      "id": "advantage-4-fiorenza-savona-breakfast-with-fiorenza",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Breakfast with Fiorenza",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, Fiorenza reserva tempo para uma reunião que pode render informações e oportunidades se você fizer as perguntas certas.",
+      "sourceBook": "Camarilla",
+      "page": "186",
+      "parentId": "loresheet-fiorenza-savona"
+    },
+    {
+      "id": "advantage-4-fiorenza-savona-friendly-benefits",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Friendly Benefits",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Uma antiga amizade com Fiorenza equivale a Mawla 3 para acesso a favores e recursos; uso abusivo encerra a relação.",
+      "sourceBook": "Camarilla",
+      "page": "186",
+      "parentId": "loresheet-fiorenza-savona"
+    },
+    {
+      "id": "advantage-4-fiorenza-savona-government-motion",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Government Motion",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Uma vez por crônica, Fiorenza influencia um líder político mortal a seu pedido, concedendo 5 dados para distribuir em um teste ligado à ação governamental.",
+      "sourceBook": "Camarilla",
+      "page": "186",
+      "parentId": "loresheet-fiorenza-savona"
+    },
+    {
+      "id": "advantage-4-fiorenza-savona-on-fiorenza-s-list",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "On Fiorenza's List",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Recebe um Retentor mortal talentoso, empregado de Fiorenza, que também espiona e reporta a ela.",
+      "sourceBook": "Camarilla",
+      "page": "186",
+      "parentId": "loresheet-fiorenza-savona"
+    },
+    {
+      "id": "advantage-4-fiorenza-savona-the-directorate",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Directorate",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "O Diretório Ventrue o recruta para subjugar Fiorenza. Se aceitar, fica sob Laço de Sangue e perde lembranças das identidades, mas recebe 6 pontos entre Contatos, Mawla e Recursos.",
+      "sourceBook": "Camarilla",
+      "page": "186",
+      "parentId": "loresheet-fiorenza-savona"
+    },
+    {
+      "id": "advantage-2-flesh-eaters-monstrous-bite",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Monstrous Bite",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Ao atacar com mordida não sofre penalidade de ataque localizado, ganha +1 sucesso em Intimidação e o dano da mordida aumenta para 3.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "223",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "225"
+        }
+      ],
+      "parentId": "loresheet-flesh-eaters"
+    },
+    {
+      "id": "advantage-2-flesh-eaters-send-a-murderer",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Send a Murderer",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +2 dados para investigar cenas de assassinato ou rastrear assassinos; também recebe 3 pontos entre Contatos policiais, Contatos de investigadores Membros e Status.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "223",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "225"
+        }
+      ],
+      "parentId": "loresheet-flesh-eaters"
+    },
+    {
+      "id": "advantage-2-flesh-eaters-the-perfect-murder",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Perfect Murder",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Com pelo menos uma noite de planejamento para um assassinato intencional a sangue-frio, ganha 1 sucesso extra em todos os testes da cena; anulado por Send a Murderer.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "223",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "225"
+        }
+      ],
+      "parentId": "loresheet-flesh-eaters"
+    },
+    {
+      "id": "advantage-2-flesh-eaters-unseen-spirit",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Unseen Spirit",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Pode ficar invisível a espíritos e fantasmas; ganha Manto das Sombras sem custo se não tiver Ofuscação; se tiver Ofuscação, seus poderes também afetam espíritos.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "223",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "225"
+        }
+      ],
+      "parentId": "loresheet-flesh-eaters"
+    },
+    {
+      "id": "advantage-2-flesh-eaters-viscus",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Viscus",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Pode comer carne mortal em vez de beber sangue; morder e causar ferimento agravado equivale a beber sangue. Também pode comer cadáveres frescos.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "223",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "225"
+        }
+      ],
+      "parentId": "loresheet-flesh-eaters"
+    },
+    {
+      "id": "advantage-1-golconda-greet-the-sun",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Greet the Sun",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode andar à luz do dia sem sofrer dano. Ao despertar na noite seguinte, entra em frenesi de Fome.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "389",
+      "parentId": "loresheet-golconda"
+    },
+    {
+      "id": "advantage-1-golconda-satisfy-the-hunger",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Satisfy the Hunger",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Uma vez por sessão, reduz a Fome em 1 sem se alimentar, até o mínimo de 1.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "389",
+      "parentId": "loresheet-golconda"
+    },
+    {
+      "id": "advantage-1-golconda-saulot-s-disciple",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Saulot’s Disciple",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Ao se entregar voluntariamente a um frenesi, garante sucesso automático no próximo teste para resistir a frenesi.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "389",
+      "parentId": "loresheet-golconda"
+    },
+    {
+      "id": "advantage-1-golconda-seeds-of-golconda",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Seeds of Golconda",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pergunte ao Narrador se uma ação pretendida prejudicaria sua busca por Golconda.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "389",
+      "parentId": "loresheet-golconda"
+    },
+    {
+      "id": "advantage-1-golconda-the-one-true-way",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The One True Way",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, ganha 3 dados em um teste Social sobre a natureza de Golconda.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "389",
+      "parentId": "loresheet-golconda"
+    },
+    {
+      "id": "advantage-2-harbingers-of-ashur-the-ashen-mask",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Ashen Mask",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Se um Toque de Humanidade morrer, pode transferir a Convicção que representa a outro mortal após estudar o cadáver como se a morte fosse pacífica; se foi pacífica, ganha +1 dado no teste de Humanidade. Interferência exige teste de frenesi de fúria (Dificuldade 3).",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "224",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "226"
+        }
+      ],
+      "parentId": "loresheet-harbingers-of-ashur"
+    },
+    {
+      "id": "advantage-2-harbingers-of-ashur-the-gold-mask",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Gold Mask",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Equivale a Influência 4 ao encobrir uma morte, ocultando suas ações e as de sua coterie.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "224",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "226"
+        }
+      ],
+      "parentId": "loresheet-harbingers-of-ashur"
+    },
+    {
+      "id": "advantage-2-harbingers-of-ashur-the-lazarene-mask",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Lazarene Mask",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Não recebe Manchas por ações para matar Hecata ou personagens que sirvam aos Hecata.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "224",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "226"
+        }
+      ],
+      "parentId": "loresheet-harbingers-of-ashur"
+    },
+    {
+      "id": "advantage-2-harbingers-of-ashur-the-obsidian-mask",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Obsidian Mask",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Pode aprender Cerimônias de Oblivion sem professor, ou com metade do tempo de treino; sofre -2 dados contra efeitos que atinjam fantasmas e +2 dados contra efeitos que controlem seu corpo.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "224",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "226"
+        }
+      ],
+      "parentId": "loresheet-harbingers-of-ashur"
+    },
+    {
+      "id": "advantage-2-harbingers-of-ashur-the-white-mask",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The White Mask",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +3 dados em testes Sociais contra Harbingers e +2 contra outros Hecata.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "224",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "226"
+        }
+      ],
+      "parentId": "loresheet-harbingers-of-ashur"
+    },
+    {
+      "id": "advantage-1-jeanette-therese-voerman-asylum-membership",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Asylum Membership",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Entra sem fila, tem assento privilegiado e pode caçar no Asylum uma ou duas vezes por sessão, dificuldade 2, se mantiver a boa relação.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "394",
+      "parentId": "loresheet-jeanette-therese-voerman"
+    },
+    {
+      "id": "advantage-1-jeanette-therese-voerman-asylum-operator",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Asylum Operator",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Pode franquear um Asylum. Enquanto o clube funcionar, distribui 4 pontos entre Refúgio, Rebanho, Recursos e Chasse do Domínio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "394",
+      "parentId": "loresheet-jeanette-therese-voerman"
+    },
+    {
+      "id": "advantage-1-jeanette-therese-voerman-jeanette-s-favorite",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Jeanette’s Favorite",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Pode se abrigar e dar festas no Asylum. Jeanette é Mawla 4 para assuntos Malkavianos e Anarquistas.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "394",
+      "parentId": "loresheet-jeanette-therese-voerman"
+    },
+    {
+      "id": "advantage-1-jeanette-therese-voerman-performing-monkey",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Performing Monkey",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "As irmãs Voerman confiam missões ao personagem e retribuem os favores que contraem com ele.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "394",
+      "parentId": "loresheet-jeanette-therese-voerman"
+    },
+    {
+      "id": "advantage-1-jeanette-therese-voerman-therese-s-favorite",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Therese’s Favorite",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Therese defende o personagem onde houver um Asylum e o orienta em negócios. Conta como Mawla 3.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "394",
+      "parentId": "loresheet-jeanette-therese-voerman"
+    },
+    {
+      "id": "advantage-2-la-famiglia-giovanni-a-cousin-s-ear",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "A Cousin's Ear",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por sessão, faz uma pergunta direta a outro membro da família Giovanni e recebe resposta sincera, mas deve responder outra pergunta. Uma vez por história, pode pedir favor a parentes mortais como Aliados 3.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "225",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "227"
+        }
+      ],
+      "parentId": "loresheet-la-famiglia-giovanni"
+    },
+    {
+      "id": "advantage-2-la-famiglia-giovanni-aspiring-anziani",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Aspiring Anziani",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe Status Hecata 5 e audiência privada com o Capuchinho a cada poucas histórias.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "225",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "227"
+        }
+      ],
+      "parentId": "loresheet-la-famiglia-giovanni"
+    },
+    {
+      "id": "advantage-2-la-famiglia-giovanni-faded-glamour",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Faded Glamour",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por sessão, adiciona 1 sucesso automático a teste Social contra outro Hecata, carniçal ou Retentor.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "225",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "227"
+        }
+      ],
+      "parentId": "loresheet-la-famiglia-giovanni"
+    },
+    {
+      "id": "advantage-2-la-famiglia-giovanni-petty-cash",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Petty Cash",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe 4 pontos gratuitos para distribuir entre Recursos e Retentores; anciãos podem retirá-los.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "225",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "227"
+        }
+      ],
+      "parentId": "loresheet-la-famiglia-giovanni"
+    },
+    {
+      "id": "advantage-2-la-famiglia-giovanni-spectre-servant",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Spectre Servant",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Tem um espectro servo com Eficácia de Aliado 4, usando estatísticas de espectro; pode convocá-lo uma vez por sessão, e ele chega em até 10 horas.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "225",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "227"
+        }
+      ],
+      "parentId": "loresheet-la-famiglia-giovanni"
+    },
+    {
+      "id": "advantage-3-nasyon-san-an-pound-of-flesh",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Pound of Flesh",
+      "points": [
+        2
+      ],
+      "requirements": "Hecata. Loresheet de linhagem.",
+      "summary": "Ao aceitar um presente oferecido livremente, recebe −3 dados em ações contra quem deu o presente naquela noite. A penalidade é recíproca.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "229",
+      "parentId": "loresheet-nasyon-san-an"
+    },
+    {
+      "id": "advantage-3-nasyon-san-an-treat-yourself",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Treat Yourself",
+      "points": [
+        3
+      ],
+      "requirements": "Hecata. Loresheet de linhagem.",
+      "summary": "Uma vez por noite, pode desfrutar comida, bebida, charuto ou sexo como um humano, sem as limitações de Humanidade ou efeitos de Fome.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "229",
+      "parentId": "loresheet-nasyon-san-an"
+    },
+    {
+      "id": "advantage-4-pure-ventrue-lineage-a-lineage-of-title",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "A Lineage of Title",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Ventrue",
+      "summary": "Ventrue apoiam automaticamente sua reivindicação a um título de domínio, salvo motivo suficiente para oposição.",
+      "sourceBook": "Camarilla",
+      "page": "187",
+      "parentId": "loresheet-pure-ventrue-lineage"
+    },
+    {
+      "id": "advantage-4-pure-ventrue-lineage-legendary-lineage",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Legendary Lineage",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Ventrue",
+      "summary": "Escolha a linhagem de Alexander, Antonius ou Mithras; cada uma concede bônus temáticos e uma vulnerabilidade específica.",
+      "sourceBook": "Camarilla",
+      "page": "187",
+      "parentId": "loresheet-pure-ventrue-lineage"
+    },
+    {
+      "id": "advantage-4-pure-ventrue-lineage-name-the-antediluvian",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Name the Antediluvian",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Ventrue",
+      "summary": "Uma vez por crônica, invocar um nome do Antediluviano Ventrue faz os Ventrue próximos pararem e ouvirem, interrompendo até um combate.",
+      "sourceBook": "Camarilla",
+      "page": "187",
+      "parentId": "loresheet-pure-ventrue-lineage"
+    },
+    {
+      "id": "advantage-4-pure-ventrue-lineage-recitation",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Recitation",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Ventrue",
+      "summary": "Uma vez por história, recitar a linhagem até um Matusalém da 4ª geração concede +1 dado em testes Sociais contra Membros durante a cena.",
+      "sourceBook": "Camarilla",
+      "page": "187",
+      "parentId": "loresheet-pure-ventrue-lineage"
+    },
+    {
+      "id": "advantage-4-pure-ventrue-lineage-sire-of-renown",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Sire of Renown",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Ventrue",
+      "summary": "Seu sire Ventrue renomado permite +1 dado em testes Sociais pertinentes ao invocar seu nome.",
+      "sourceBook": "Camarilla",
+      "page": "187",
+      "parentId": "loresheet-pure-ventrue-lineage"
+    },
+    {
+      "id": "advantage-1-rudi-gangrel-advocate",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Gangrel Advocate",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Ganha 1 dado em testes Sociais que envolvam Gangrel. Carisma + Política pode reunir representantes Gangrel e da Camarilla para negociar.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "396",
+      "parentId": "loresheet-rudi"
+    },
+    {
+      "id": "advantage-1-rudi-newfound-rights",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Newfound Rights",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode repetir uma parada de Perícia ao agir contra o establishment ou denunciá-lo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "396",
+      "parentId": "loresheet-rudi"
+    },
+    {
+      "id": "advantage-1-rudi-rudi-s-army",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Rudi’s Army",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Lidera uma brigada e distribui 6 pontos entre Aliados, Influência e Contatos. Pode orientar sua atuação, mas o grupo tem autonomia.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "396",
+      "parentId": "loresheet-rudi"
+    },
+    {
+      "id": "advantage-1-rudi-the-bear-pack",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Bear Pack",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "O grupo atua como Mawla 3. Uma vez por história, seus membros ganham 1 sucesso automático ao mobilizar Anarquistas ou mortais marginalizados contra o establishment.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "396",
+      "parentId": "loresheet-rudi"
+    },
+    {
+      "id": "advantage-1-rudi-them-and-theirs",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Them and Theirs",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Pressente quando um Pilar de qualquer integrante da coterie está sob ameaça.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "396",
+      "parentId": "loresheet-rudi"
+    },
+    {
+      "id": "advantage-1-sect-war-veteran-active-participant",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Active Participant",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Recebe 3 pontos de Status ou Mawla por sua atuação ou por um antigo companheiro.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "392",
+      "parentId": "loresheet-sect-war-veteran"
+    },
+    {
+      "id": "advantage-1-sect-war-veteran-no-vampire-s-land",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "No Vampire’s Land",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Aumenta em 2 o Portillon do Domínio e ganha 2 dados em testes pertinentes de Manha, Ladroagem e Furtividade em dois domínios vizinhos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "392",
+      "parentId": "loresheet-sect-war-veteran"
+    },
+    {
+      "id": "advantage-1-sect-war-veteran-sect-agitator",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Sect Agitator",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Ganha 2 dados em testes Sociais para acirrar tensões entre seitas.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "392",
+      "parentId": "loresheet-sect-war-veteran"
+    },
+    {
+      "id": "advantage-1-sect-war-veteran-survivor",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Survivor",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode pedir ao Narrador uma informação sobre a guerra de seitas no seu domínio.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "392",
+      "parentId": "loresheet-sect-war-veteran"
+    },
+    {
+      "id": "advantage-1-sect-war-veteran-trophy-kill",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Trophy Kill",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode usar a fama de ter matado um vampiro conhecido para evitar uma disputa em que a reputação ajude. O feito também pode atrair inimigos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "392",
+      "parentId": "loresheet-sect-war-veteran"
+    },
+    {
+      "id": "advantage-2-servitor-of-irad-do-the-will-of-the-ancients",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Do the Will of the Ancients",
+      "points": [
+        4
+      ],
+      "requirements": "Membro do culto dos Servidores de Irad",
+      "summary": "Uma vez por história, pode ignorar a Maldição de clã enquanto Servidor de Irad.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "230",
+      "parentId": "loresheet-servitor-of-irad"
+    },
+    {
+      "id": "advantage-2-servitor-of-irad-kill-thy-brother",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Kill Thy Brother",
+      "points": [
+        5
+      ],
+      "requirements": "Membro do culto dos Servidores de Irad",
+      "summary": "Uma vez por história, ganha +2 dados ao atacar vampiro com arma/poder que cause dano agravado à Saúde; não precisa testar frenesi de resistência se envolver fogo.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "230",
+      "parentId": "loresheet-servitor-of-irad"
+    },
+    {
+      "id": "advantage-2-servitor-of-irad-know-the-will-of-the-ancients",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Know the Will of the Ancients",
+      "points": [
+        3
+      ],
+      "requirements": "Membro do culto dos Servidores de Irad",
+      "summary": "Enquanto membro, ganha uma Convicção ligada à infiltração; a filiação ao culto serve como seu toque de humanidade e a Convicção pode mudar ao infiltrar novo grupo.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "230",
+      "parentId": "loresheet-servitor-of-irad"
+    },
+    {
+      "id": "advantage-2-servitor-of-irad-shield-of-irad",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Shield of Irad",
+      "points": [
+        1
+      ],
+      "requirements": "Membro do culto dos Servidores de Irad",
+      "summary": "Recebe +1 dado em testes para mentir a outros Membros.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "230",
+      "parentId": "loresheet-servitor-of-irad"
+    },
+    {
+      "id": "advantage-2-servitor-of-irad-sword-of-irad",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Sword of Irad",
+      "points": [
+        2
+      ],
+      "requirements": "Membro do culto dos Servidores de Irad",
+      "summary": "Uma vez por história, adiciona 3 dados a um teste essencial aos planos do culto.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "230",
+      "parentId": "loresheet-servitor-of-irad"
+    },
+    {
+      "id": "advantage-1-the-bahari-dangerous-reputation",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Dangerous Reputation",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, recebe dois dados para intimidar vampiros que cultuam Caim, se souberem de sua ligação com os Bahari.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "382",
+      "parentId": "loresheet-the-bahari"
+    },
+    {
+      "id": "advantage-1-the-bahari-first-cursed",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "First-Cursed",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Caminha na primeira hora do dia e última do crepúsculo e pode ter relações sem despertar o Sangue; emana perigo e causa efeitos adversos a quem o examina com Auspícios.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "382",
+      "parentId": "loresheet-the-bahari"
+    },
+    {
+      "id": "advantage-1-the-bahari-ritual-scarification",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Ritual Scarification",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por sessão, pode causar a si um dano agravado para recuperar um nível de dano de Força de Vontade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "382",
+      "parentId": "loresheet-the-bahari"
+    },
+    {
+      "id": "advantage-1-the-bahari-sacrifice-the-children",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Sacrifice the Children",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Ao diablerizar sua cria, recebe três dados extras para absorver Disciplinas.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "382",
+      "parentId": "loresheet-the-bahari"
+    },
+    {
+      "id": "advantage-1-the-bahari-the-womb-s-blood",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Womb’s Blood",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, beber sangue do útero concede dois pontos temporários em Vigor ou Determinação até o amanhecer.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "382",
+      "parentId": "loresheet-the-bahari"
+    },
+    {
+      "id": "advantage-1-the-circulatory-system-blood-sommelier",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Blood Sommelier",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Recebe dois dados para descobrir Ressonâncias, pode justificar três pontos em Contatos, Aliados ou Refúgio e pergunta uma vez por história sobre as propriedades do sangue do recipiente mais valioso.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "386",
+      "parentId": "loresheet-the-circulatory-system"
+    },
+    {
+      "id": "advantage-1-the-circulatory-system-farm-upstate",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Farm Upstate",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Conhece uma fazenda de recipientes equivalente a Rebanho 4; pode invadi-la, alugá-la ou tentar dominá-la, mas só pode alimentar-se uma vez por semana sem assumir o controle.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "386",
+      "parentId": "loresheet-the-circulatory-system"
+    },
+    {
+      "id": "advantage-1-the-circulatory-system-little-black-book",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Little Black Book",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "O livro de experimentos concede um dado a testes para localizar ou analisar uma linhagem de sangue e reduz pela metade o tempo de pesquisa de fórmulas thin-blood de dois ou três pontos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "386",
+      "parentId": "loresheet-the-circulatory-system"
+    },
+    {
+      "id": "advantage-1-the-circulatory-system-secure-transit",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Secure Transit",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Tem acesso a uma van armada do Sistema Circulatório e consegue organizar transporte seguro de um ou mais Membros.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "386",
+      "parentId": "loresheet-the-circulatory-system"
+    },
+    {
+      "id": "advantage-1-the-circulatory-system-tap-into-the-system",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Tap into the System",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, solicita recipientes de sangue específicos para transmitir capacidades ou atender à preferência alimentar de um Ventrue.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "386",
+      "parentId": "loresheet-the-circulatory-system"
+    },
+    {
+      "id": "advantage-2-the-criminal-puttanesca-friends-in-low-places",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Friends in Low Places",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe 2 pontos para dividir entre Aliados e Recursos e pode realocá-los no início de cada história; ficam sob escrutínio policial.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "226",
+      "parentId": "loresheet-the-criminal-puttanesca"
+    },
+    {
+      "id": "advantage-2-the-criminal-puttanesca-get-the-squad-together",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Get the Squad Together",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por história, reúne uma gangue local Puttanesca e mortais equivalentes a Aliados 5 para uma briga; recebe sucesso automático em testes para convencer outros de que a surra é necessária.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "226",
+      "parentId": "loresheet-the-criminal-puttanesca"
+    },
+    {
+      "id": "advantage-2-the-criminal-puttanesca-show-your-belly",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Show Your Belly",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +3 dados para convencer pessoas a não feri-lo, colocá-lo em perigo ou agir contra você.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "226",
+      "parentId": "loresheet-the-criminal-puttanesca"
+    },
+    {
+      "id": "advantage-2-the-criminal-puttanesca-show-your-fists",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Show Your Fists",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Contra mortais, recebe +2 dados em Intimidação e aumenta em 1 o modificador de dano desarmado.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "226",
+      "parentId": "loresheet-the-criminal-puttanesca"
+    },
+    {
+      "id": "advantage-2-the-criminal-puttanesca-the-don",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Don",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +3 pontos cada em Contatos, Influência e Recursos para empreendimentos criminosos; exige manutenção cuidadosa para evitar inimigos como o FBI.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "226",
+      "parentId": "loresheet-the-criminal-puttanesca"
+    },
+    {
+      "id": "advantage-4-the-cult-of-mithras-leo",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Leo",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Mitraístas confiam em você com mensagens e informações; recebe +1 dado em testes não ligados a Disciplina para conquistar a confiança de outros vampiros.",
+      "sourceBook": "Camarilla",
+      "page": "188",
+      "parentId": "loresheet-the-cult-of-mithras"
+    },
+    {
+      "id": "advantage-4-the-cult-of-mithras-neophyte",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Neophyte",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Pode liderar pequeno culto mortal e recebe +1 dado em testes Sociais ao interagir com seu Rebanho ou Retentores.",
+      "sourceBook": "Camarilla",
+      "page": "188",
+      "parentId": "loresheet-the-cult-of-mithras"
+    },
+    {
+      "id": "advantage-4-the-cult-of-mithras-nymphus",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Nymphus",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Conhece linhagens e costumes Ventrue/Mitraicos, recebe +2 dados em testes sobre eles e Status 2 entre Ventrue.",
+      "sourceBook": "Camarilla",
+      "page": "188",
+      "parentId": "loresheet-the-cult-of-mithras"
+    },
+    {
+      "id": "advantage-4-the-cult-of-mithras-perses",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Perses",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Recebe uma espada curta e autoridade do culto para assassinar inimigos, com proteção e recursos; ganha 3 pontos de Antecedentes em domínio com presença do culto.",
+      "sourceBook": "Camarilla",
+      "page": "188",
+      "parentId": "loresheet-the-cult-of-mithras"
+    },
+    {
+      "id": "advantage-4-the-cult-of-mithras-unconquered",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Unconquered",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Mithras vive em você e pode falar sem compelir; quando o agrada, recebe +3 dados em testes de Dominação, Fortitude ou Presença (escolha uma) pelo restante da noite.",
+      "sourceBook": "Camarilla",
+      "page": "188",
+      "parentId": "loresheet-the-cult-of-mithras"
+    },
+    {
+      "id": "advantage-1-the-first-inquisition-black-spot",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Black Spot",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Identificou um local que a Segunda Inquisição teme; uma vez por história, pode fazer os caçadores suspenderem a busca ali.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "388",
+      "parentId": "loresheet-the-first-inquisition"
+    },
+    {
+      "id": "advantage-1-the-first-inquisition-mistakes-of-the-past",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Mistakes of the Past",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, pergunta ao Narrador uma informação sobre a Inquisição original e pode ensinar seus perigos históricos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "388",
+      "parentId": "loresheet-the-first-inquisition"
+    },
+    {
+      "id": "advantage-1-the-first-inquisition-names-of-the-guilty",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Names of the Guilty",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Uma vez por história, pergunta o nome de um descendente local de um Membro que manipulou a Inquisição, se houver.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "388",
+      "parentId": "loresheet-the-first-inquisition"
+    },
+    {
+      "id": "advantage-1-the-first-inquisition-the-second-act",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Second Act",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Tem um contato na Segunda Inquisição ou arquidiocese católica e sabe obter ou plantar informações, sem controlá-lo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "388",
+      "parentId": "loresheet-the-first-inquisition"
+    },
+    {
+      "id": "advantage-1-the-first-inquisition-the-sect-of-st-james",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Sect of St. James",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Tem contato com a Seita de São Tiago; seu abade equivale a Contatos 4 e pode ser procurado uma vez por história.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "388",
+      "parentId": "loresheet-the-first-inquisition"
+    },
+    {
+      "id": "advantage-2-the-gorgons-controlling-the-beast",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Controlling the Beast",
+      "points": [
+        4
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por sessão, pode converter um crítico bagunçado em crítico durante combate.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "227",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "228"
+        }
+      ],
+      "parentId": "loresheet-the-gorgons"
+    },
+    {
+      "id": "advantage-2-the-gorgons-four-humours",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Four Humours",
+      "points": [
+        3
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por história, a mordida impõe penalidade de 2 dados às ações que não atendam à ressonância atual da vítima mortal até o fim da noite ou mudança de ressonância; com Discrasia, a penalidade é 3.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "227",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "228"
+        }
+      ],
+      "parentId": "loresheet-the-gorgons"
+    },
+    {
+      "id": "advantage-2-the-gorgons-medusa-s-gaze",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Medusa's Gaze",
+      "points": [
+        5
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por sessão, ao vencer Intimidação ou conflito, impede os derrotados de agir no próximo turno. Fora de combate, ficam imóveis por uma cena salvo teste de Força de Vontade de dificuldade 5.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "228",
+      "additionalSources": [
+        {
+          "sourceBook": "Cults of the Blood Gods",
+          "page": "227"
+        }
+      ],
+      "parentId": "loresheet-the-gorgons"
+    },
+    {
+      "id": "advantage-2-the-gorgons-protection",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Protection",
+      "points": [
+        2
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Recebe +2 dados ao usar a manobra Bloquear para proteger outra pessoa.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "227",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "228"
+        }
+      ],
+      "parentId": "loresheet-the-gorgons"
+    },
+    {
+      "id": "advantage-2-the-gorgons-the-serpent-s-kiss",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Serpent's Kiss",
+      "points": [
+        1
+      ],
+      "requirements": "Personagem Hecata; integrante da linhagem indicada",
+      "summary": "Uma vez por história, a mordida pode infectar uma presa mortal, que sofre 1 dano agravado à Saúde por noite durante três noites; não afeta vampiros.",
+      "sourceBook": "Cults of the Blood Gods",
+      "page": "227",
+      "additionalSources": [
+        {
+          "sourceBook": "Vampire: The Masquerade Players Guide",
+          "page": "228"
+        }
+      ],
+      "parentId": "loresheet-the-gorgons"
+    },
+    {
+      "id": "advantage-4-the-pyramid-apprentice",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Apprentice",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "É aprendiz ou mestre de um aprendiz Tremere e recebe Mawla 1.",
+      "sourceBook": "Camarilla",
+      "page": "189",
+      "parentId": "loresheet-the-pyramid"
+    },
+    {
+      "id": "advantage-4-the-pyramid-pontifex",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Pontifex",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "É especialista de destaque num campo; com acesso à biblioteca, recebe +3 dados para testes de busca de informação no campo e Status Tremere 3.",
+      "sourceBook": "Camarilla",
+      "page": "189",
+      "parentId": "loresheet-the-pyramid"
+    },
+    {
+      "id": "advantage-4-the-pyramid-regent",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Regent",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "É Regente de uma capela, recebe Status Tremere 1 e Refúgio 3, e deve zelar pela segurança e acomodação dos Tremere.",
+      "sourceBook": "Camarilla",
+      "page": "189",
+      "parentId": "loresheet-the-pyramid"
+    },
+    {
+      "id": "advantage-4-the-pyramid-savant",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Savant",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Uma vez por crônica, pode pedir favor maior a um Regente por um experimento, ritual menor novo ou descoberta de saber perdido, mantendo boa relação se o pedido não for ofensivo.",
+      "sourceBook": "Camarilla",
+      "page": "189",
+      "parentId": "loresheet-the-pyramid"
+    },
+    {
+      "id": "advantage-4-the-pyramid-the-new-council",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The New Council",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "É considerado potencial membro do novo Conselho dos Sete por algo único que oferece ao clã e recebe Status Tremere 4.",
+      "sourceBook": "Camarilla",
+      "page": "189",
+      "parentId": "loresheet-the-pyramid"
+    },
+    {
+      "id": "advantage-1-the-trinity-antonius-architecture",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Antonius’ Architecture",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Ganha 2 dados em Política sobre governo de domínio. Uma vez por história, pode mediar e pacificar um debate na corte.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "393",
+      "parentId": "loresheet-the-trinity"
+    },
+    {
+      "id": "advantage-1-the-trinity-constantinople",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Constantinople",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode fazer ao Narrador uma pergunta sobre o passado de Constantinopla e receber resposta correta.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "393",
+      "parentId": "loresheet-the-trinity"
+    },
+    {
+      "id": "advantage-1-the-trinity-the-dracon",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Dracon",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Tem Dracon como Mawla 5 para assuntos espirituais e de Disciplinas.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "393",
+      "parentId": "loresheet-the-trinity"
+    },
+    {
+      "id": "advantage-1-the-trinity-the-dream",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Dream",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Ganha 1 dado em Intuição para avaliar a Besta de outra pessoa. Uma vez por história, pode gastar 1 de Força de Vontade para que outro vampiro repita até 3 dados ao resistir a frenesi.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "393",
+      "parentId": "loresheet-the-trinity"
+    },
+    {
+      "id": "advantage-1-the-trinity-the-new-trinity",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The New Trinity",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, remove até 5 Máculas recebidas em ações para realizar a Nova Trindade antes do teste de Remorso.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "393",
+      "parentId": "loresheet-the-trinity"
+    },
+    {
+      "id": "advantage-1-the-week-of-nightmares-blood-of-zapathasura",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Blood of Zapathasura",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Possui um frasco de vitae do Antediluviano Ravnos. O Narrador determina o efeito de seu uso.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "395",
+      "parentId": "loresheet-the-week-of-nightmares"
+    },
+    {
+      "id": "advantage-1-the-week-of-nightmares-i-was-there",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "I Was There",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, pode usar sua reputação de sobrevivente para obter um favor menor de interessados na Semana dos Pesadelos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "395",
+      "parentId": "loresheet-the-week-of-nightmares"
+    },
+    {
+      "id": "advantage-1-the-week-of-nightmares-oral-history",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Oral History",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Ganha 3 dados de Performance ao narrar a Semana dos Pesadelos.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "395",
+      "parentId": "loresheet-the-week-of-nightmares"
+    },
+    {
+      "id": "advantage-1-the-week-of-nightmares-ravnos-remains",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Ravnos Remains",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Tem sobreviventes Ravnos como Mawla 3. Eles trazem avisos e notícias e podem ser convencidos a criar ilusões uma vez por crônica.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "395",
+      "parentId": "loresheet-the-week-of-nightmares"
+    },
+    {
+      "id": "advantage-1-the-week-of-nightmares-the-red-star",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Red Star",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, observar a estrela por 10 minutos permite reduzir a Fome a 2 ou ganhar 1 dado em uma Disciplina pela noite.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "395",
+      "parentId": "loresheet-the-week-of-nightmares"
+    },
+    {
+      "id": "advantage-1-theo-bell-bell-s-circle",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Bell’s Circle",
+      "points": [
+        4
+      ],
+      "requirements": "—",
+      "summary": "Theo Bell confia em você e equivale a um Mawla 5, embora a associação traga desvantagens.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "383",
+      "parentId": "loresheet-theo-bell"
+    },
+    {
+      "id": "advantage-1-theo-bell-contact-information",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Contact Information",
+      "points": [
+        3
+      ],
+      "requirements": "—",
+      "summary": "Consegue enviar uma mensagem a Theo Bell; a resposta e seus efeitos ficam a critério do Narrador.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "383",
+      "parentId": "loresheet-theo-bell"
+    },
+    {
+      "id": "advantage-1-theo-bell-rebel-cell",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Rebel Cell",
+      "points": [
+        1
+      ],
+      "requirements": "—",
+      "summary": "Comanda um grupo equivalente a Aliados 3 que realiza uma tarefa perigosa sem sua presença e depois se dispersa até a próxima história.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "383",
+      "parentId": "loresheet-theo-bell"
+    },
+    {
+      "id": "advantage-1-theo-bell-sect-neutrality",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Sect Neutrality",
+      "points": [
+        5
+      ],
+      "requirements": "—",
+      "summary": "Comanda um pequeno grupo de Brujah com quem pode influenciar alinhamentos; recebe cinco pontos para distribuir entre Contatos, Refúgio, Mawla e Retentores.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "383",
+      "parentId": "loresheet-theo-bell"
+    },
+    {
+      "id": "advantage-1-theo-bell-true-anarch",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "True Anarch",
+      "points": [
+        2
+      ],
+      "requirements": "—",
+      "summary": "Tem registros e informações sobre vampiros que desertaram para o Movimento Anarquista; recebe dois sucessos automáticos em Investigação sobre eles.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "383",
+      "parentId": "loresheet-theo-bell"
+    },
+    {
+      "id": "advantage-4-victoria-ash-ashen-kiss",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Ashen Kiss",
+      "points": [
+        1
+      ],
+      "requirements": "",
+      "summary": "Dificuldades de testes Sociais envolvendo Victoria Ash ou alguém ligado a ela são reduzidas em 1.",
+      "sourceBook": "Camarilla",
+      "page": "190",
+      "parentId": "loresheet-victoria-ash"
+    },
+    {
+      "id": "advantage-4-victoria-ash-celebrity-affectations",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Celebrity Affectations",
+      "points": [
+        4
+      ],
+      "requirements": "",
+      "summary": "Conta com ônibus de turnê bem equipado (Refúgio 2 móvel) e pequena equipe (Rebanho ou Retentores 2).",
+      "sourceBook": "Camarilla",
+      "page": "190",
+      "parentId": "loresheet-victoria-ash"
+    },
+    {
+      "id": "advantage-4-victoria-ash-patron-lover-companion",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Patron, Lover, Companion",
+      "points": [
+        5
+      ],
+      "requirements": "",
+      "summary": "Uma vez por crônica, Victoria faz grandes esforços para proteger você; por uma sessão conta como Mawla 5 e concede Status 3.",
+      "sourceBook": "Camarilla",
+      "page": "190",
+      "parentId": "loresheet-victoria-ash"
+    },
+    {
+      "id": "advantage-4-victoria-ash-vermilion-invitation",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "Vermilion Invitation",
+      "points": [
+        2
+      ],
+      "requirements": "",
+      "summary": "Uma vez por história, usa seu conhecimento do Casamento Vermelhão para obter +3 dados em teste Social com participante, mediante justificativa plausível.",
+      "sourceBook": "Camarilla",
+      "page": "190",
+      "parentId": "loresheet-victoria-ash"
+    },
+    {
+      "id": "advantage-4-victoria-ash-what-makes-them-tick",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "What Makes Them Tick",
+      "points": [
+        3
+      ],
+      "requirements": "",
+      "summary": "Recebe +2 dados em Intuição ao investigar vulnerabilidades de um alvo.",
+      "sourceBook": "Camarilla",
+      "page": "190",
+      "parentId": "loresheet-victoria-ash"
+    },
+    {
+      "id": "flaw-1-folkloric-bane-holy-water",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Holy water",
+      "points": [
+        1
+      ],
+      "requirements": "Escolher uma maldição folclórica, como luz ultravioleta, prata ou água benta.",
+      "summary": "Água benta causa dano agravado como fogo.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-bane"
+    },
+    {
+      "id": "flaw-1-folkloric-bane-silver",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Silver or silver-plated weapons",
+      "points": [
+        1
+      ],
+      "requirements": "Escolher uma maldição folclórica, como luz ultravioleta, prata ou água benta.",
+      "summary": "Armas de prata ou banhadas a prata causam dano agravado. Tocar prata causa 1 dano agravado.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-bane"
+    },
+    {
+      "id": "flaw-1-folkloric-bane-ultraviolet-light",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Ultraviolet light",
+      "points": [
+        1
+      ],
+      "requirements": "Escolher uma maldição folclórica, como luz ultravioleta, prata ou água benta.",
+      "summary": "Luz ultravioleta causa dano agravado como luz solar direta.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-bane"
+    },
+    {
+      "id": "flaw-1-folkloric-block-garlic",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Garlic",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Precisa recuar ou gastar Força de Vontade diante de alho.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "flaw-1-folkloric-block-holy-symbols",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Holy symbols",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Diante de símbolo sagrado exibido por qualquer fiel, precisa recuar ou gastar Força de Vontade para passar.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "flaw-1-folkloric-block-running-water",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Running water",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Precisa recuar ou gastar Força de Vontade para atravessar água corrente visível.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "flaw-1-folkloric-block-spilled-seeds",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Spilled seeds",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Precisa contar sementes derramadas antes de prosseguir ou gastar Força de Vontade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "flaw-1-folkloric-block-uninvited-threshold",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Uninvited threshold",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Não pode cruzar a soleira de uma casa sem convite do dono, a menos que gaste Força de Vontade.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "flaw-1-folkloric-block-white-animal",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "White animal",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Precisa recuar ou gastar Força de Vontade quando confrontado por um animal branco.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "flaw-1-folkloric-block-wild-roses",
+      "type": "flaw",
+      "category": "Mérito: Mitológico",
+      "name": "Wild roses",
+      "points": [
+        1
+      ],
+      "requirements": "Cada bloqueio é um defeito separado; selecionar o objeto/condição que provoca a reação.",
+      "summary": "Precisa recuar ou gastar Força de Vontade diante de rosas silvestres.",
+      "sourceBook": "Livro de Regras - Inglês.pdf",
+      "page": "182",
+      "parentId": "flaw-1-folkloric-block"
+    },
+    {
+      "id": "advantage-3-nasyon-san-an-csi-shit",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "CSI Shit",
+      "points": [
+        1
+      ],
+      "requirements": "Hecata. Loresheet de linhagem.",
+      "summary": "Ao examinar cuidadosamente um cadáver mortal, identifica imediatamente a causa da morte; pode testar mesmo se a causa foi ocultada sobrenaturalmente.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "229",
+      "additionalSources": [
+        {
+          "sourceBook": "Cults of the Blood Gods",
+          "page": "222"
+        }
+      ],
+      "parentId": "loresheet-nasyon-san-an"
+    },
+    {
+      "id": "advantage-3-nasyon-san-an-my-setite-friend",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "My Setite Friend",
+      "points": [
+        4
+      ],
+      "requirements": "Hecata. Loresheet de linhagem.",
+      "summary": "Tem contato no Ministério e pode pedir um favor por história, equivalente a 3 pontos de Antecedentes apropriados, como Aliados, Influência ou Recursos.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "229",
+      "additionalSources": [
+        {
+          "sourceBook": "Cults of the Blood Gods",
+          "page": "222"
+        }
+      ],
+      "parentId": "loresheet-nasyon-san-an"
+    },
+    {
+      "id": "advantage-3-nasyon-san-an-the-silk-hat",
+      "type": "advantage",
+      "category": "Loresheet",
+      "name": "The Silk Hat",
+      "points": [
+        5
+      ],
+      "requirements": "Hecata. Loresheet de linhagem.",
+      "summary": "Tem o efeito de Mawla 5 até aceitar o posto sucessório do Barão; ajuda chega de modos enigmáticos.",
+      "sourceBook": "Vampire: The Masquerade Players Guide",
+      "page": "229",
+      "additionalSources": [
+        {
+          "sourceBook": "Cults of the Blood Gods",
+          "page": "222"
+        }
+      ],
+      "parentId": "loresheet-nasyon-san-an"
+    }
+  ]
+}

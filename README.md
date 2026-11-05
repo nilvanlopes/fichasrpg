@@ -147,6 +147,40 @@ Para atualizar os dados, exporte a mesma aba como CSV e execute
 `python3 server/import-vampire-catalog.py caminho/disciplinas.csv`; o script importa
 nomes, níveis, descrição, regras e a referência de fonte.
 Reinicie a API para aplicar o catálogo atualizado ao banco.
+Os códigos da legenda **Referências de fontes** da planilha identificam o livro:
+`1` corresponde a `Livro de Regras - Inglês.pdf` e `2`/`2.0` a
+`Cults of the Blood Gods`. As colunas opcionais `Livro` e `Página` permitem
+informar livro e página por poder. Se a coluna de página estiver vazia, o card
+mostra **Página não informada**.
+
+Nas seções **Vantagens** e **Defeitos**, clicar em uma linha abre o catálogo
+do tipo correspondente. A seleção preenche o nome e os pontos. Um item com
+custos alternativos pede o valor antes de gravar, e um item **Sem pontos**
+deixa as bolinhas vazias. O seletor e o card mostram o texto original, livro e
+página. A opção **Adicionar personalizado** permite registrar itens de
+mesa, e as entradas das fichas antigas continuam editáveis.
+
+Melhorias e defeitos de Refúgio aparecem no card da própria linha de Refúgio.
+Máscara, Loresheets e as variantes folclóricas também agrupam suas subopções.
+Cada subopção mantém sua própria pontuação, fonte e descrição.
+
+O catálogo vem das abas **Vantagens e Defeitos**, **Subopções** e **Referências
+de fontes** da mesma planilha. Exporte cada aba como CSV e regenere os dados com
+`python3 server/import-vampire-advantages-flaws.py vantagens-e-defeitos.csv referencias.csv --suboptions subopcoes.csv`.
+Os IDs devem ser mantidos quando uma opção for revisada. O resultado fica em
+`server/data/vampire-advantages-flaws.json`, usado em ambientes onde o catálogo
+ainda não foi importado. A rota autenticada
+`GET /api/systems/vampiro/advantages-flaws` lê o catálogo importado do PostgreSQL.
+
+Para importar também **Conteúdo e Texto Exato** no PostgreSQL, rode os comandos
+abaixo no ambiente que tem acesso ao banco da aplicação. A tabela
+`vampire_advantages_flaws` guarda o texto original e vincula cada subopção ao ID da opção principal.
+
+```bash
+python3 server/import-vampire-advantages-flaws.py vantagens-e-defeitos.csv referencias.csv \
+  --suboptions subopcoes.csv --include-original-text --output /tmp/vampire-advantages-flaws-db.json
+node server/store-vampire-advantages-flaws.js < /tmp/vampire-advantages-flaws-db.json
+```
 
 O visual de Vampiro segue a [ficha de referência](https://fichavampiro.netlify.app/):
 moldura e logotipo, tipografia, três colunas e tabelas compactas. Em telas pequenas,

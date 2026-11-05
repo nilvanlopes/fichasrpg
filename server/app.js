@@ -3,6 +3,7 @@ import { pipeline } from "node:stream/promises";
 import { S3Client, GetObjectCommand, HeadObjectCommand, PutObjectCommand,
   DeleteObjectCommand, DeleteObjectsCommand } from "@aws-sdk/client-s3";
 import { registerSignupRoutes } from "./signup.js";
+import { loadVampireAdvantages } from "./vampireAdvantagesCatalog.js";
 
 const SYSTEMS = new Set(["mutantes", "vampiro"]);
 const SYSTEM_LABELS = { mutantes: "Mutantes & Malfeitores", vampiro: "Vampiro: A Máscara" };
@@ -197,6 +198,10 @@ export function createApp({ pool, authUrl, publicOrigin, fetchAuth = fetch }) {
   app.use("/api", requireAccount());
 
   app.get("/api/session", (req, res) => res.json({ user: req.account }));
+
+  app.get("/api/systems/vampiro/advantages-flaws", async (_req, res) => {
+    res.json(await loadVampireAdvantages(pool));
+  });
 
   app.get("/api/systems/vampiro/disciplines", async (req, res) => {
     const { rows } = await pool.query(`SELECT d.id, d.name, d.source_url,

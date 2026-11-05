@@ -1,0 +1,120 @@
+.vampire-haven-options {
+  display: grid;
+  gap: 1.25rem;
+  min-width: 0;
+  color: var(--ink);
+}
+
+.vampire-haven-options h3 {
+  margin: 0 0 .65rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.vampire-haven-ranks,
+.vampire-haven-group {
+  display: grid;
+  gap: .55rem;
+  min-width: 0;
+}
+
+.vampire-haven-rank {
+  display: grid;
+  grid-template-columns: auto minmax(5.5rem, auto) minmax(0, 1fr);
+  align-items: start;
+  gap: .65rem;
+  padding: .7rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: .45rem;
+  cursor: pointer;
+}
+
+.vampire-haven-rank:has(input:checked),
+.vampire-haven-option.is-selected {
+  border-color: var(--focus);
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+}
+
+.vampire-haven-rank input {
+  margin: .2rem 0 0;
+  accent-color: var(--ink);
+}
+
+.vampire-haven-rank-cost,
+.vampire-haven-cost {
+  font-weight: 700;
+}
+
+.vampire-haven-rank-text,
+.vampire-haven-original {
+  min-width: 0;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.vampire-haven-option {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  min-width: 0;
+  padding: .75rem .85rem;
+  border: 1px solid var(--rule);
+  border-radius: .45rem;
+}
+
+.vampire-haven-option-copy { min-width: 0; }
+.vampire-haven-option h4 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .75rem; margin: 0; font-size: .95rem; }
+.vampire-haven-original { margin: .35rem 0 0; }
+.vampire-haven-source { margin: .4rem 0 0; font-size: .82rem; opacity: .75; }
+.vampire-haven-control { flex: 0 0 auto; }
+.vampire-haven-remove { display: block; margin-top: .4rem; padding: .25rem .4rem; border: 0; background: transparent; color: inherit; text-decoration: underline; cursor: pointer; }
+.vampire-haven-saved-cost { display: inline-block; padding: .45rem .2rem; font-weight: 700; }
+
+.vampire-haven-toggle,
+.vampire-haven-cost-choices button,
+.vampire-haven-actions button {
+  min-height: 2.5rem;
+  padding: .45rem .75rem;
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.vampire-haven-toggle[aria-pressed="true"],
+.vampire-haven-cost-choices button[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.vampire-haven-cost-choices { display: flex; flex-wrap: wrap; gap: .35rem; }
+.vampire-haven-dots { display: flex; align-items: center; gap: .12rem; }
+.vampire-haven-dots .vampire-haven-dot { display: grid; width: 1.8rem; height: 2.5rem; place-items: center; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.vampire-haven-dot span { width: .95rem; height: .95rem; border: 1px solid currentColor; border-radius: 50%; }
+.vampire-haven-dot span.is-filled { background: var(--ink); }
+.vampire-haven-dot-value { min-width: 1.2rem; text-align: center; font-variant-numeric: tabular-nums; }
+
+.vampire-haven-actions { display: flex; justify-content: flex-end; gap: .6rem; padding-top: .25rem; }
+.vampire-haven-actions .vampire-haven-save { border-color: var(--ink); background: var(--ink); color: var(--paper); }
+.vampire-haven-options button:disabled { cursor: default; opacity: .55; }
+
+.vampire-haven-options button:focus-visible,
+.vampire-haven-options input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .vampire-haven-rank { grid-template-columns: auto minmax(0, 1fr); gap: .45rem .6rem; }
+  .vampire-haven-rank-text { grid-column: 2; }
+  .vampire-haven-option { flex-direction: column; gap: .65rem; }
+  .vampire-haven-control { width: 100%; }
+  .vampire-haven-cost-choices { width: 100%; }
+  .vampire-haven-cost-choices button { flex: 1 1 auto; }
+}

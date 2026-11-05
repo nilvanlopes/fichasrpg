@@ -45,11 +45,28 @@ export const disciplines = Array.from({ length: 9 }, (_, index) => ({
 export const advantages = Array.from({ length: 10 }, (_, index) => ({
   name: `v${index + 1}`,
   points: index === 0 ? [...pointFields(206, 4), "rd230"] : pointFields(226 + index * 5),
+  extraPoint: `v${index + 1}-extra-point`,
 }));
 export const flaws = Array.from({ length: 10 }, (_, index) => ({
   name: `d${index + 1}`,
   points: index === 2 ? [...pointFields(286, 4), "rd300"] : pointFields(index < 2 ? 276 + index * 5 : 286 + index * 5),
 }));
+
+export function backgroundRating(form, slot) {
+  const points = slot.points.reduce((count, key, index) => form[key] ? index + 1 : count, 0);
+  return points + Number(Boolean(slot.extraPoint) && points === slot.points.length && form[slot.extraPoint] === true);
+}
+
+export function readBackgroundSubitems(form, slot) {
+  try {
+    const items = JSON.parse(form[`${slot.name}-catalog-subitems`] || "[]");
+    if (!Array.isArray(items)) return [];
+    return items.filter(item => typeof item?.id === "string" && typeof item.name === "string" &&
+      (item.type === "advantage" || item.type === "flaw") && Number.isInteger(item.points) && item.points >= 0 && item.points <= 6);
+  } catch {
+    return [];
+  }
+}
 
 export const bloodFields = [
   ["ss", "Surto de Sangue"], ["qr", "Quantidade Recuperada"], ["bp", "Bônus de Poder"],

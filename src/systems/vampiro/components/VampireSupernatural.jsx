@@ -2,6 +2,7 @@ import React from "react";
 import { LineField } from "../../../shared/ui/FormField";
 import { advantages, bloodFields, flaws, pointFields, trackFields } from "../data.js";
 import { DotRating, StateTrack, VampireField, VampirePanel } from "./VampireFields";
+import { VampireBackgroundsCatalog } from "./VampireBackgroundsCatalog";
 
 export function VampireBlood({ form, onChange }) {
   return (
@@ -33,24 +34,10 @@ function VampirePotency({ form, onChange }) {
   );
 }
 
-function BackgroundList({ title, id, entries, form, onChange }) {
-  return (
-    <VampirePanel title={title} id={id} className="vampire-background-list">
-      {entries.map(({ name, points }, index) => (
-        <div className="vampire-background" key={name}>
-          <LineField name={name} label={`${title}: descrição ${index + 1}`} value={form[name]} onChange={onChange} />
-          <DotRating fields={points} label={`${title}: linha ${index + 1}`} form={form} onChange={onChange} />
-        </div>
-      ))}
-    </VampirePanel>
-  );
-}
-
 export function VampireBackgrounds(props) {
   return (
     <div className="vampire-grid vampire-backgrounds">
-      <BackgroundList title="Vantagens" id="vampire-advantages-title" entries={advantages} {...props} />
-      <BackgroundList title="Defeitos" id="vampire-flaws-title" entries={flaws} {...props} />
+      <VampireBackgroundsCatalog {...props} />
       <VampirePotency {...props} />
     </div>
   );

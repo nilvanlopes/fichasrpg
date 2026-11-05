@@ -89,6 +89,47 @@ test("first visit lists no sheets for each authenticated account", async () => {
     assert.deepEqual((await response.json()).sheets, []);
   }
 });
+test("o catálogo de Vantagens e Defeitos exige login e mantém custos, fontes e grupos", async () => {
+  const path = "/api/systems/vampiro/advantages-flaws";
+  assert.equal((await page(path)).status, 401);
+  const response = await get("A", path);
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get("Cache-Control"), "no-store");
+  const { entries } = await response.json();
+  assert.ok(entries.some(entry => entry.type === "advantage"));
+  assert.ok(entries.some(entry => entry.type === "flaw"));
+  assert.ok(entries.some(entry => entry.points.length > 1));
+  assert.ok(entries.some(entry => entry.points.length === 1 && entry.points[0] === 0));
+  assert.equal(new Set(entries.map(entry => entry.id)).size, entries.length);
+  assert.ok(entries.every(entry => entry.sourceBook && entry.page));
+  const byId = new Map(entries.map(entry => [entry.id, entry]));
+  assert.equal(byId.get("advantage-1-laboratory").parentId, "advantage-1-haven");
+  assert.ok(entries.filter(entry => entry.parentId).every(entry => byId.has(entry.parentId)));
+  assert.ok(entries.some(entry => entry.groupOnly && entry.category === "Loresheet"));
+  assert.deepEqual(entries.filter(entry => entry.pickerCategory === "Visual").map(entry => entry.displayName).sort(),
+    ["Belo", "Deslumbrante", "Feio", "Repulsivo"]);
+});
+
+test("o seletor de Vantagens e Defeitos recebe o texto original armazenado no PostgreSQL", async () => {
+  const id = "qa-original-text";
+  const entry = {
+    type: "advantage", name: "Example", category: "Test", points: [1, 2],
+    summary: "Resumo", sourceBook: "Book", page: "188",
+  };
+  const original = "Original rule\n\n• First rank.\n•• Second rank.";
+  await pool.query(`INSERT INTO vampire_advantages_flaws (id, source_url, entry, original_text)
+    VALUES ($1, $2, $3, $4)`, [id, "https://example.test", entry, original]);
+  try {
+    const response = await get("A", "/api/systems/vampiro/advantages-flaws");
+    assert.equal(response.status, 200);
+    const item = (await response.json()).entries.find(value => value.id === id);
+    assert.equal(item.originalText, original);
+    assert.deepEqual(item.rankNotes, { 1: "First rank.", 2: "Second rank." });
+  } finally {
+    await pool.query("DELETE FROM vampire_advantages_flaws WHERE id = $1", [id]);
+  }
+});
+
 test("two accounts save and read independent records", async () => {
   for (const user of ["A", "B"]) {
     const created = await writeSheet(user, "/api/sheets", "POST", {
