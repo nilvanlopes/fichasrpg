@@ -14,15 +14,16 @@ export function SheetEditorLayout({ sheet, system, actions, onNotes, children })
         sheetId={sheet.sheet?.id} sheetName={sheet.sheet?.name} system={system} user={sheet.user}
         disabled={!sheet.ready || Boolean(sheet.legacy)} saving={sheet.saving} conflict={conflict}
         actions={sheet.ready ? actions : null}
-        error={sheet.ready && sheet.failure && !conflict ? sheet.status : ""}
+        error={sheet.ready && sheet.failure && !conflict && !sheet.sessionInterrupted ? sheet.status : ""}
         onNotes={sheet.ready ? onNotes : undefined}
+        onLoginRequired={sheet.requireLogin}
       />
       {!sheet.ready ? (
         <section className="account-notice" aria-live="polite">
           <h1>{sheet.loading ? "Carregando sua ficha…" : "Não foi possível abrir sua ficha"}</h1>
           <p>{sheet.status}</p>
-          {!sheet.loading && (["LOGIN_REQUIRED", "ACCESS_DENIED"].includes(sheet.failure)
-            ? <a href="/outpost.goauthentik.io/start">Entrar com sua conta</a>
+          {!sheet.loading && (["LOGIN_REQUIRED", "ACCESS_DENIED", "ACCOUNT_MISMATCH"].includes(sheet.failure)
+            ? <button type="button" onClick={sheet.resumeLogin}>Entrar com sua conta</button>
             : <button type="button" onClick={sheet.reload}>Tentar novamente</button>)}
         </section>
       ) : (
@@ -40,8 +41,14 @@ export function SheetEditorLayout({ sheet, system, actions, onNotes, children })
               <button type="button" onClick={sheet.reload}>Recarregar ficha</button>
             </section>
           )}
+          {sheet.sessionInterrupted && (
+            <section className="account-notice" role="alert">
+              <p>{sheet.status}</p>
+              <button type="button" onClick={sheet.resumeLogin} disabled={sheet.saving}>Entrar com a conta original</button>
+            </section>
+          )}
           <fieldset className="sheet-fields" aria-label="Campos da ficha"
-            disabled={sheet.importing || sheet.deleting || Boolean(sheet.legacy) || conflict}>
+            disabled={sheet.importing || sheet.deleting || Boolean(sheet.legacy) || conflict || ["ACCOUNT_MISMATCH", "ACCOUNT_CHANGED"].includes(sheet.failure)}>
             {children}
           </fieldset>
         </>

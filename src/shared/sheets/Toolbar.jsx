@@ -20,7 +20,7 @@ function Icon({ name }) {
 }
 
 export function Toolbar({ onSave, onPrint, onClear, onNew, onReload, onLogout, onDelete, onExport, onImport, user, disabled, saving, deleting, importing,
-  conflict, sheetId, sheetName, system, actions, error, onNotes, onUndo, onRedo, canUndo = false, canRedo = false }) {
+  conflict, sheetId, sheetName, system, actions, error, onNotes, onLoginRequired, onUndo, onRedo, canUndo = false, canRedo = false }) {
   const [open, setOpen] = useState(false);
   const [sheetList, setSheetList] = useState({ items: [], loading: true, error: "" });
   const [listRefresh, setListRefresh] = useState(0);
@@ -32,17 +32,19 @@ export function Toolbar({ onSave, onPrint, onClear, onNew, onReload, onLogout, o
     if (!open || !user?.uid || !system) return undefined;
     let active = true;
     setSheetList({ items: [], loading: true, error: "" });
-    apiRequest("/api/sheets").then(result => {
+    apiRequest("/api/sheets", { sessionAccount: user.uid }).then(result => {
       if (!active) return;
       if (result.user.uid !== user.uid) {
-        throw new Error("Sua conta mudou. Recarregue a página.");
+        throw Object.assign(new Error("Sua conta mudou. Entre com a conta original."), { code: "LOGIN_REQUIRED" });
       }
       setSheetList({ items: result.sheets.filter(sheet => sheet.system === system), loading: false, error: "" });
     }).catch(error => {
-      if (active) setSheetList({ items: [], loading: false, error: error.message });
+      if (!active) return;
+      if (error.code === "LOGIN_REQUIRED") onLoginRequired?.();
+      setSheetList({ items: [], loading: false, error: error.message });
     });
     return () => { active = false; };
-  }, [open, user?.uid, system, sheetId, listRefresh]);
+  }, [open, user?.uid, system, sheetId, listRefresh, onLoginRequired]);
 
   useEffect(() => {
     function start(event) {

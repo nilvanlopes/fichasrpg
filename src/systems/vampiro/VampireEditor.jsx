@@ -33,9 +33,11 @@ export function VampireEditor({ sheet }) {
               <VampireIdentity {...fields} />
               <VampireAttributes {...fields} />
               <VampireSkills {...fields} />
-              <VampireDisciplines {...fields} disabled={sheet.failure === "SHEET_CONFLICT" || sheet.importing || sheet.deleting || Boolean(sheet.legacy)} />
+              <VampireDisciplines {...fields} accountUid={sheet.user?.uid} onLoginRequired={sheet.requireLogin}
+                disabled={sheet.failure === "SHEET_CONFLICT" || sheet.importing || sheet.deleting || Boolean(sheet.legacy)} />
               <VampireBlood {...fields} />
-              <VampireBackgrounds {...fields} />
+              <VampireBackgrounds {...fields} accountUid={sheet.user?.uid} onLoginRequired={sheet.requireLogin}
+                disabled={sheet.failure === "SHEET_CONFLICT" || sheet.importing || sheet.deleting || Boolean(sheet.legacy)} />
             </div>
           </div>
         </main>

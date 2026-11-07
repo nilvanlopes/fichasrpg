@@ -1,6 +1,9 @@
+import { renewSession } from "./sessionRenewal.js";
+
 const messages = {
   LOGIN_REQUIRED: "Sua sessão expirou. Entre novamente.",
   ACCESS_DENIED: "Esta conta ainda não tem acesso às fichas de RPG.",
+  ACCOUNT_CHANGED: "Entre com a mesma conta para continuar editando esta ficha.",
   AUTH_UNAVAILABLE: "A autenticação está indisponível. Tente novamente.",
   DATABASE_UNAVAILABLE: "Não foi possível acessar o banco agora.",
   CONNECTION_FAILED: "Sem conexão com o servidor.",
@@ -16,24 +19,40 @@ const messages = {
   enrollment_flow_failed: "Não foi possível concluir o cadastro. Tente novamente ou fale com a administração.",
 };
 
-export async function apiRequest(path, options = {}) {
+function needsLogin(response) {
+  return response.type === "opaqueredirect" || response.status === 401;
+}
+
+export async function fetchWithSession(path, options = {}, account) {
+  const send = () => fetch(path, {
+    ...options,
+    credentials: "same-origin",
+    cache: "no-store",
+    redirect: "manual",
+    signal: AbortSignal.timeout(15000),
+  });
+  let response = await send();
+  if (account && needsLogin(response)) {
+    const user = await renewSession();
+    if (user?.uid === account) response = await send();
+  }
+  return response;
+}
+
+export async function apiRequest(path, { sessionAccount, renewOnUnauthorized = true, ...options } = {}) {
   let response;
   try {
-    response = await fetch(path, {
+    response = await fetchWithSession(path, {
       ...options,
-      credentials: "same-origin",
-      cache: "no-store",
-      redirect: "manual",
-      signal: AbortSignal.timeout(15000),
       headers: { Accept: "application/json", ...options.headers },
-    });
+    }, renewOnUnauthorized ? sessionAccount : undefined);
   } catch {
     throw Object.assign(new Error(messages.CONNECTION_FAILED), { code: "CONNECTION_FAILED" });
   }
-  if (response.type === "opaqueredirect" || response.status === 401) {
+  if (needsLogin(response)) {
     // The public HTML lets link readers see the portal's metadata. Browsers
     // start SSO only when an account API requires a session.
-    if (!path.startsWith("/api/signup/")) {
+    if (!sessionAccount && !path.startsWith("/api/signup/")) {
       const login = new URL("/outpost.goauthentik.io/start", window.location.origin);
       login.searchParams.set("rd", window.location.href);
       window.location.replace(login.href);
