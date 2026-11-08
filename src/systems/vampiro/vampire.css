@@ -326,6 +326,58 @@
 .vampire-experience { display: grid; justify-content: center; gap: .4em; margin-top: 1.2em; }
 .vampire-experience .vampire-field { display: grid; gap: .2em; font-weight: bold; }
 .vampire-experience .line-input { height: 2.5cqw; }
+.vampire-experience-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75em;
+  min-height: 28px;
+  padding: 0 .3em;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.vampire-experience-trigger:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.vampire-experience-dialog details { border-block-start: 1px solid var(--rule); }
+.vampire-experience-dialog summary { padding: .45em 0; cursor: pointer; }
+.vampire-experience-dialog summary strong { float: inline-end; }
+.vampire-experience-dialog ul { margin: 0; padding: 0 .75em .6em; list-style: none; }
+.vampire-experience-dialog li,
+.vampire-experience-total {
+  display: flex;
+  justify-content: space-between;
+  gap: .75em;
+}
+.vampire-experience-dialog li + li { margin-top: .45em; }
+.vampire-experience-dialog strong { white-space: nowrap; }
+.vampire-experience-dialog small { display: block; font-size: .875em; }
+.vampire-experience-note { font-size: .9em; }
+.vampire-experience-credit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4em;
+  margin-top: 1em;
+}
+.vampire-experience-credit input {
+  box-sizing: border-box;
+  width: 6em;
+  padding: .2em .4em;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+.vampire-experience-total {
+  margin-bottom: 0;
+  padding-top: .5em;
+  border-top: 1px solid var(--rule);
+}
 /* Hide the retired inline notes panel in tabs awaiting a reload. */
 .vampire-root > .vampire-notes { display: none; }
 
@@ -403,6 +455,7 @@
   .vampire-skill { min-height: 2.5cqw; }
   .vampire-discipline > .line-input, .vampire-discipline-name { height: 2cqw; }
   .vampire-root .vampire-discipline-line { height: 2cqw; }
+  .vampire-root .vampire-rite-line { min-height: 1.8cqw; }
   .vampire-discipline-dialog, .vampire-power-card:popover-open { display: none; }
   .vampire-experience-trigger > [aria-hidden] { display: none; }
   .vampire-background { min-height: 2.4cqw; height: auto; }

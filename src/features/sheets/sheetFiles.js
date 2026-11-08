@@ -6,7 +6,8 @@ export function characterName(form, system) {
 }
 
 export function sheetExport(sheet, form) {
-  return { version: 1, system: sheet.system, name: characterName(form, sheet.system) || sheet.name, form };
+  const exportedForm = getSystem(sheet.system)?.prepareFormForOutput?.(form) ?? form;
+  return { version: 1, system: sheet.system, name: characterName(form, sheet.system) || sheet.name, form: exportedForm };
 }
 
 export function downloadSheet(sheet, form) {

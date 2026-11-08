@@ -4,10 +4,12 @@ import { downloadSheet, parseSheetFile, sheetExport } from "./sheetFiles.js";
 import { vampireForm } from "../../../test/fixtures/vampire.js";
 
 for (const system of ["mutantes", "vampiro"]) {
-  test(`${system}: exportação e importação preservam todos os campos`, () => {
+  test(`${system}: exportação e importação preservam os campos editáveis`, () => {
     const form = { [system === "mutantes" ? "nome-personagem" : "nome"]: "Herói da Noite", marcado: true, pontos: 4, notas: "a\nb", vazio: "" };
+    if (system === "vampiro") Object.assign(form, { et: "44", eg: "44" });
     const exported = sheetExport({ system, name: "Nome anterior", id: "original", owner_uid: "privado" }, form);
-    assert.deepEqual(parseSheetFile(JSON.stringify(exported), system), { system, name: "Herói da Noite", form });
+    const expected = system === "vampiro" ? { ...form, eg: "0" } : form;
+    assert.deepEqual(parseSheetFile(JSON.stringify(exported), system), { system, name: "Herói da Noite", form: expected });
     assert.equal(exported.owner_uid, undefined);
     assert.equal(exported.id, undefined);
   });

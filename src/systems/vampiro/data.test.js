@@ -3,6 +3,7 @@ import { test } from "node:test";
 import { advantages, attributes, bloodFields, disciplines, flaws, identityFields, nextTrackValue,
   pointFields, skills, trackFields, trackStates, trackValue } from "./data.js";
 import { parseSheetFile, sheetExport } from "../../features/sheets/sheetFiles.js";
+import { calculateVampireExperience } from "./experience.js";
 import { vampireDotFields, vampireForm, vampireTextFields, vampireTrackFields } from "../../../test/fixtures/vampire.js";
 
 test("every legacy field is represented once, including irregular point ranges", () => {
@@ -37,10 +38,12 @@ test("each track cycles through its own allowed states and returns to empty", ()
   assert.equal(trackValue("2", "hunger"), "1");
 });
 
-test("export and import preserve all vampire fields and their types", () => {
+test("export and import preserve vampire fields and update derived XP", () => {
   const form = vampireForm();
   const data = sheetExport({ system: "vampiro", name: "Ficha" }, form);
-  assert.deepEqual(parseSheetFile(JSON.stringify(data), "vampiro").form, form);
+  assert.deepEqual(parseSheetFile(JSON.stringify(data), "vampiro").form, {
+    ...form, eg: String(calculateVampireExperience(form).total),
+  });
   const legacy = [{ tema: "dark" }, ...Object.entries(form).filter(([id]) => id !== "vampire-theme").map(([id, value]) =>
     typeof value === "boolean" ? { id, checked: value } : id.startsWith("es") ? { id, alt: value } : { id, value })];
   assert.deepEqual(parseSheetFile(JSON.stringify(legacy), "vampiro").form, form);
