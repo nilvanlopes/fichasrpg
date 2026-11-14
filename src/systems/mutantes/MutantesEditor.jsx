@@ -24,7 +24,7 @@ export function MutantesEditor({ sheet }) {
     <SheetEditorLayout sheet={sheet} system="mutantes">
       <main className="mutantes-root sheets" spellCheck={false}>
         <CharacterPage form={sheet.form} derived={derived} onChange={sheet.onChange} onOpenPointsBreakdown={openPointsBreakdown} />
-        <CampaignPage form={sheet.form} derived={derived} sheetId={sheet.sheet?.id} user={sheet.user}
+        <CampaignPage form={sheet.form} derived={derived} sheetId={sheet.sheet?.id} user={sheet.user} resumeLogin={sheet.resumeLogin}
           saving={sheet.saving} saveSheet={sheet.save} onChange={sheet.onChange} pointsBreakdownRef={pointsBreakdownRef} />
         <PrintPages form={sheet.form} derived={derived} onChange={sheet.onChange} />
       </main>

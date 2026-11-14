@@ -1,6 +1,7 @@
 import React, { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import Cropper from "react-easy-crop";
 import "react-easy-crop/react-easy-crop.css";
+import { fetchWithSession } from "../../../shared/api/client.js";
 
 const allowedTypes = new Set(["image/jpeg", "image/png", "image/webp", "image/gif", "image/avif"]);
 const maxImageSize = 10 * 1024 * 1024;
@@ -17,17 +18,15 @@ function readDrawing(value) {
   }
 }
 
-function openLogin() {
-  const login = new URL("/outpost.goauthentik.io/start", window.location.origin);
-  login.searchParams.set("rd", window.location.href);
-  window.location.assign(login.href);
+function checkDrawingSession(response) {
+  if (response.status === 401 || response.type === "opaqueredirect") {
+    throw Object.assign(new Error("Sua sessão expirou. Entre novamente para continuar editando o desenho."), { loginRequired: true });
+  }
 }
 
-async function readSource(url) {
-  const response = await fetch(url, { credentials: "same-origin", cache: "no-store", redirect: "manual" });
-  if (response.status === 401 || response.type === "opaqueredirect") {
-    throw new Error("Sua sessão expirou. Atualize a ficha e entre novamente para editar a imagem.");
-  }
+async function readSource(url, uid) {
+  const response = await fetchWithSession(url, {}, uid);
+  checkDrawingSession(response);
   if (!response.ok) throw new Error(response.status === 404
     ? "A imagem não foi encontrada nesta ficha."
     : "Não foi possível abrir a imagem desta ficha.");
@@ -102,7 +101,7 @@ async function makePreview(blobUrl, fit, cropArea, rotation) {
   return blobFromCanvas(output);
 }
 
-export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange }) {
+export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange, resumeLogin }) {
   const inputRef = useRef(null);
   const stageRef = useRef(null);
   const dialogRef = useRef(null);
@@ -121,6 +120,12 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
   const [dragging, setDragging] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [loginRequired, setLoginRequired] = useState(false);
+  const continueLogin = () => {
+    if (!resumeLogin) return;
+    if (editing && !window.confirm("O ajuste do desenho ainda não foi aplicado. Ao entrar novamente, você precisará selecionar e aplicar o desenho outra vez. Continuar?")) return;
+    resumeLogin();
+  };
   const drawing = useMemo(() => readDrawing(value), [value]);
   const baseUrl = sheetId ? `/api/sheets/${encodeURIComponent(sheetId)}/drawing` : "";
   const imageUrl = drawing && baseUrl
@@ -200,8 +205,9 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
     if (!imageUrl || busy) return;
     setBusy(true);
     setError("");
+    setLoginRequired(false);
     try {
-      const blob = await readSource(`${baseUrl}/source?v=${encodeURIComponent(drawing.updatedAt)}`);
+      const blob = await readSource(`${baseUrl}/source?v=${encodeURIComponent(drawing.updatedAt)}`, user.uid);
       resetSource();
       const url = URL.createObjectURL(blob);
       const image = await loadImage(url);
@@ -221,6 +227,7 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
       setEditing(true);
     } catch (loadError) {
       setError(loadError.message);
+      setLoginRequired(Boolean(loadError.loginRequired));
     } finally {
       setBusy(false);
     }
@@ -236,6 +243,7 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
     if (!user?.uid || !sourceUrl || busy) return;
     setBusy(true);
     setError("");
+    setLoginRequired(false);
     try {
       let targetSheetId = sheetId;
       if (!targetSheetId) {
@@ -251,26 +259,18 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
       };
       if (sourceFile) {
         headers["Content-Type"] = sourceFile.type;
-        const originalResponse = await fetch(`/api/sheets/${encodeURIComponent(targetSheetId)}/drawing/source`, {
-          method: "PUT", credentials: "same-origin", cache: "no-store", redirect: "manual",
-          headers, body: sourceFile,
-        });
-        if (originalResponse.status === 401 || originalResponse.type === "opaqueredirect") {
-          openLogin();
-          throw new Error("Sua sessão expirou. Entre novamente.");
-        }
+        const originalResponse = await fetchWithSession(`/api/sheets/${encodeURIComponent(targetSheetId)}/drawing/source`, {
+          method: "PUT", headers, body: sourceFile,
+        }, user.uid);
+        checkDrawingSession(originalResponse);
         if (!originalResponse.ok) throw new Error("Não foi possível enviar a imagem original.");
       }
 
       const preview = await makePreview(sourceUrl, fit, cropPixels, rotation);
-      const previewResponse = await fetch(`/api/sheets/${encodeURIComponent(targetSheetId)}/drawing`, {
-        method: "PUT", credentials: "same-origin", cache: "no-store", redirect: "manual",
-        headers: { ...headers, "Content-Type": preview.type || "image/webp" }, body: preview,
-      });
-      if (previewResponse.status === 401 || previewResponse.type === "opaqueredirect") {
-        openLogin();
-        throw new Error("Sua sessão expirou. Entre novamente.");
-      }
+      const previewResponse = await fetchWithSession(`/api/sheets/${encodeURIComponent(targetSheetId)}/drawing`, {
+        method: "PUT", headers: { ...headers, "Content-Type": preview.type || "image/webp" }, body: preview,
+      }, user.uid);
+      checkDrawingSession(previewResponse);
       const responseType = previewResponse.headers.get("Content-Type") || "";
       const result = responseType.includes("application/json") ? await previewResponse.json() : {};
       if (!previewResponse.ok) {
@@ -286,6 +286,7 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
       resetSource();
     } catch (uploadError) {
       setError(uploadError.message || "Não foi possível enviar o desenho desta ficha.");
+      setLoginRequired(Boolean(uploadError.loginRequired));
     } finally {
       setBusy(false);
     }
@@ -296,19 +297,18 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
     if (!window.confirm("Remover o desenho desta ficha?")) return;
     setBusy(true);
     setError("");
+    setLoginRequired(false);
     try {
-      const response = await fetch(baseUrl, {
-        method: "DELETE", credentials: "same-origin", cache: "no-store", redirect: "manual",
+      const response = await fetchWithSession(baseUrl, {
+        method: "DELETE",
         headers: { Accept: "application/json", "X-Ficha-Request": "1", "X-Ficha-Account": user.uid },
-      });
-      if (response.status === 401 || response.type === "opaqueredirect") {
-        openLogin();
-        throw new Error("Sua sessão expirou. Entre novamente.");
-      }
+      }, user.uid);
+      checkDrawingSession(response);
       if (!response.ok && response.status !== 404) throw new Error("Não foi possível remover o desenho.");
       onChange("desenho", "");
     } catch (removeError) {
       setError(removeError.message);
+      setLoginRequired(Boolean(removeError.loginRequired));
     } finally {
       setBusy(false);
     }
@@ -344,7 +344,7 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
           <button type="button" onClick={event => { event.stopPropagation(); editExisting(); }} disabled={busy}>Editar imagem</button>
           <button type="button" onClick={remove} disabled={busy}>Remover</button>
         </div>}
-        {error && <span className="drawing-error" role="alert">{error}</span>}
+        {error && <span className="drawing-error" role="alert">{error}{loginRequired && resumeLogin && <> <button type="button" onClick={continueLogin}>Entrar novamente</button></>}</span>}
         <input ref={inputRef} type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif"
           hidden onClick={event => event.stopPropagation()}
           onChange={event => { beginFile(event.target.files?.[0]); event.target.value = ""; }} />
@@ -377,7 +377,7 @@ export function DrawingField({ sheetId, user, saving, saveSheet, value, onChange
           <label>Rotação <input type="range" min="-180" max="180" step="1" value={rotation}
             onChange={event => setRotation(Number(event.target.value))} /> <span>{rotation}°</span></label>
         </div>}
-        {error && <p className="drawing-editor-error" role="alert">{error}</p>}
+        {error && <p className="drawing-editor-error" role="alert">{error}{loginRequired && resumeLogin && <> <button type="button" onClick={continueLogin}>Entrar novamente</button></>}</p>}
         <footer>
           <button type="button" onClick={closeEditor} disabled={busy}>Cancelar</button>
           <button type="button" onClick={upload} disabled={busy || (fit === "cover" && !cropPixels)}>

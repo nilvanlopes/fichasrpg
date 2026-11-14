@@ -260,7 +260,7 @@ function PrintCampaignNotes({ form }) {
   );
 }
 
-export function CampaignPage({ form, derived, sheetId, user, saving, saveSheet, onChange, pointsBreakdownRef }) {
+export function CampaignPage({ form, derived, sheetId, user, saving, saveSheet, onChange, pointsBreakdownRef, resumeLogin }) {
   return (
     <section className="sheet-page page-two" aria-labelledby="campaign-title">
       <div className="campaign-layout">
@@ -275,7 +275,7 @@ export function CampaignPage({ form, derived, sheetId, user, saving, saveSheet, 
           <PrintCampaignNotes form={form} />
           <section className="panel drawing-panel" aria-labelledby="drawing-title">
             <h2 className="section-title" id="drawing-title">Desenho do personagem</h2>
-            <DrawingField sheetId={sheetId} user={user} saving={saving} saveSheet={saveSheet}
+            <DrawingField sheetId={sheetId} user={user} saving={saving} saveSheet={saveSheet} resumeLogin={resumeLogin}
               value={form.desenho} onChange={onChange} />
           </section>
         </div>
