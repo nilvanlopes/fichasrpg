@@ -164,11 +164,11 @@ if (gpuCanvas && fallbackCanvas && cards.length === 2) {
     const ratio = state.cssHeight / state.cssWidth;
     state.heightV = 1.18;
     state.widthV = 1.18 * 1.123 * ratio;
-    state.leftV = (mobile.matches ? 0.5 : 0.86) - state.widthV * 0.5;
+    state.leftV = (mobile.matches ? 0.5 : 0.70) - state.widthV * 0.5;
     state.topV = -0.12;
     state.heightM = 1.22;
     state.widthM = 1.22 * 0.93 * ratio;
-    state.leftM = (mobile.matches ? 0.5 : 0.86) - state.widthM * 0.5;
+    state.leftM = (mobile.matches ? 0.5 : 0.70) - state.widthM * 0.5;
     state.topM = -0.045;
     const dpr = Math.min(devicePixelRatio || 1, 1.5);
     fallbackCanvas.width = Math.round(state.cssWidth * dpr);
@@ -238,7 +238,7 @@ if (gpuCanvas && fallbackCanvas && cards.length === 2) {
 }
 
 function createWebGLRenderer(canvas, atlas) {
-  const gl = canvas.getContext("webgl", { alpha: true, antialias: false, premultipliedAlpha: false, depth: false });
+  const gl = canvas.getContext("webgl", { alpha: true, antialias: false, premultipliedAlpha: true, depth: false });
   if (!gl) return null;
   const compile = (type, source) => {
     const shader = gl.createShader(type);
@@ -255,7 +255,11 @@ function createWebGLRenderer(canvas, atlas) {
   gl.attachShader(program, compile(gl.FRAGMENT_SHADER, `precision highp float;
     varying vec2 uv; uniform sampler2D atlas; ${uniforms}
     vec4 dust() { ${body} }
-    void main() { vec4 color = dust(); gl_FragColor = vec4(pow(max(color.rgb, vec3(0.0)), vec3(1.0 / 2.2)), color.a); }`));
+    void main() {
+      vec4 color = dust();
+      vec3 srgb = pow(max(color.rgb, vec3(0.0)), vec3(1.0 / 2.2));
+      gl_FragColor = vec4(srgb * color.a, color.a);
+    }`));
   gl.linkProgram(program);
   if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
   gl.useProgram(program);

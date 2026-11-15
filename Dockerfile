@@ -3,10 +3,10 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 FROM dependencies AS build
-COPY index.html ./
+COPY index.html vite.config.js ./
 COPY src ./src
 COPY public ./public
-RUN npm run build
+RUN npm run build && test -s dist/assets/portal/landing-background.js
 
 FROM node:24-alpine@sha256:44fce696f38ba8c987c4db89954051000bbd05ffd8d8659ba15ed4a8602e937f AS api
 WORKDIR /app
